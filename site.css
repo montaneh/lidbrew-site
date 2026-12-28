@@ -139,15 +139,15 @@ h1{font-size:12vw;margin:18px 0}.mock{padding:17px 15px}.status{padding:22px 0 2
 /* Pair each situation with its outcome, including on narrow screens. */
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .duo+.duo{margin-top:22px}
-.scenes figure{margin:0;position:relative;border:1px solid #805c4217;border-radius:28px;background:linear-gradient(150deg,#fff8ef,#f7e8dc);overflow:hidden;color:#432e25}
-.scenes figure+figure{background:linear-gradient(145deg,#edfaf4,#c9ecde);color:#153e35}
-.scenes figure figcaption>span{display:inline-block;margin:0 0 14px;font-size:13px;font-weight:600;background:#ffffffbc;border-radius:24px;padding:5px 14px}
+.scenes figure{margin:0;position:relative;isolation:isolate;border:1px solid var(--line);border-radius:28px;background:#fff;overflow:hidden;color:#432e25}
+.scenes figure+figure{background:#f2fbf7;color:#153e35}
+.scenes figure figcaption>span{display:inline-block;margin:0 0 14px;font-size:13px;font-weight:600;background:#f1f2ee;border-radius:24px;padding:5px 14px}
 .scenes figure+figure figcaption>span{background:#216b57;color:white}
-.scenes .comic{aspect-ratio:1.515;background:url(before-after.webp) 0 0/200.6% auto no-repeat}
+.scenes .comic{aspect-ratio:1.515;mix-blend-mode:multiply;background:url(before-after.webp?v=4) 0 0/200.6% auto no-repeat}
 .duo figure+figure .comic{background-position:100% 0}
 .duo+.duo .comic{background-position:0 100%}
 .duo+.duo figure+figure .comic{background-position:100% 100%}
-.scenes figcaption{padding:22px 6% 26px}
+.scenes figcaption{padding:16px 6% 26px}
 .scenes h3{font-size:clamp(20px,1.8vw,26px);line-height:1.35}
 .scenes p{margin:0;color:inherit}
 .scenes small{display:block;margin-top:12px;color:#376056;line-height:1.6}
