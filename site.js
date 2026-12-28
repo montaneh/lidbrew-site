@@ -3,7 +3,7 @@ const copy={
 contrast:['Before & after','使用前后'],
 sceneTitle:['Your AI is busy. You can step away.','AI 还在忙，你可以先走开。'],
 before:['Before','使用前'],after:['With LidBrew','有了 LidBrew'],
-wedge:['One finger on the job','这条缝，谁也别碰。'],
+wedge:['My thumb’s keeping my Mac awake.','这条缝，谁也别碰。'],
 wedgeLine:['“I carry my Mac half open everywhere. What if closing it stops the job?”','「端着半开的 Mac，走到哪儿都不敢合。」'],
 snap:['One satisfying click.','咔哒。合上了。'],
 snapLine:['“Once LidBrew says it’s safe to close, I shut the lid. My agent keeps coding.”','「看到『可以合盖』，啪，合上。AI 接着干活。」'],

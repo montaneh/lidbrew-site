@@ -141,23 +141,19 @@ h1{font-size:12vw;margin:18px 0}.mock{padding:17px 15px}.status{padding:22px 0 2
 .duo+.duo{margin-top:22px}
 .scenes figure{margin:0;position:relative;border:1px solid #805c4217;border-radius:28px;background:linear-gradient(150deg,#fff8ef,#f7e8dc);overflow:hidden;color:#432e25}
 .scenes figure+figure{background:linear-gradient(145deg,#edfaf4,#c9ecde);color:#153e35}
-.scenes figure>span{display:inline-block;margin:22px 0 0 6%;font-size:13px;font-weight:600;background:#ffffffbc;border-radius:24px;padding:5px 14px}
-.scenes figure+figure>span{background:#216b57;color:white}
-.scenes .comic{width:100%;height:auto;display:block;stroke:#223934;stroke-width:2.8;fill:none;margin:6px 0 0}
-.scenes figcaption{padding:14px 6% 28px}
+.scenes figure figcaption>span{display:inline-block;margin:0 0 14px;font-size:13px;font-weight:600;background:#ffffffbc;border-radius:24px;padding:5px 14px}
+.scenes figure+figure figcaption>span{background:#216b57;color:white}
+.scenes .comic{aspect-ratio:1.515;background:url(coffee-break.webp) 0 0/200.6% auto no-repeat}
+.duo figure+figure .comic{background-position:100% 0}
+.duo+.duo .comic{background-position:0 100%}
+.duo+.duo figure+figure .comic{background-position:100% 100%}
+.scenes figcaption{padding:22px 6% 26px}
 .scenes h3{font-size:clamp(20px,1.8vw,26px);line-height:1.35}
 .scenes p{margin:0;color:inherit}
 .scenes small{display:block;margin-top:12px;color:#376056;line-height:1.6}
-@media(prefers-reduced-motion:no-preference){
- .comic .pulse{animation:brew-light 2s ease-in-out infinite alternate}
- .comic .spin{animation:brew-turn 2s linear infinite}
- .comic .gear{animation-duration:12s}
- @keyframes brew-turn{to{transform:rotate(360deg)}}
- @keyframes brew-light{to{opacity:.35}}
-}
 @media(max-width:760px){
  .duo{grid-template-columns:1fr;gap:12px}
  .duo+.duo{margin-top:32px}
- .scenes figure>span{margin-top:16px}
- .scenes figcaption{padding:10px 6% 20px}
+
+ .scenes figcaption{padding:18px 6% 20px}
 }
