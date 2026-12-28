@@ -1,5 +1,18 @@
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
 const copy={
+contrast:['Before & after','使用前后'],
+sceneTitle:['Your AI is busy. You can step away.','AI 还在忙，你可以先走开。'],
+before:['Before','使用前'],after:['With LidBrew','有了 LidBrew'],
+wedge:['One finger on the job','这条缝，谁也别碰。'],
+wedgeLine:['“I carry my Mac half open everywhere. What if closing it stops the job?”','「端着半开的 Mac，走到哪儿都不敢合。」'],
+snap:['One satisfying click.','咔哒。合上了。'],
+snapLine:['“Once LidBrew says it’s safe to close, I shut the lid. My agent keeps coding.”','「看到『可以合盖』，啪，合上。AI 接着干活。」'],
+vent:['Keep your Mac ventilated. End protection and confirm sleep before packing it away.','运行时保持通风。装包前请结束守护，确认 Mac 已睡眠。'],
+peek:['A coffee break. An audience.','点杯咖啡，代码都被看光了。'],
+peekLine:['“I was gone for two minutes. My code and chats were on display the whole time.”','「怕任务中断，没敢锁屏。才走开两分钟，代码和聊天记录全摊在那儿。」'],
+darkScreen:['Screen off. Agent on.','屏幕休息，AI 不休息。'],
+darkLine:['“I lock my Mac and let the screen go dark. My agent keeps working while I grab coffee.”','「锁好屏，放心去取咖啡。屏幕黑了，AI 还在跑。」'],
+lockHint:['Lock with ⌃⌘Q for privacy. Turn Display Off Now only blanks the screen.','离座前按 ⌃⌘Q 锁屏。「立即熄屏」只关闭显示器。'],
 how:['How it works','工作原理'],features:['Features','功能'],faq:['FAQ','常见问题'],download:['Download','下载'],get:['Download for Mac','下载 Mac 版'],play:['See it in action','观看演示'],eyebrow:['A menu bar app for Mac','Mac 菜单栏工具'],
 headline:['Your agents<br>need coffee.<br><em>You need sleep.</em>','你的 AI 需要咖啡，<br><em>而你需要睡眠。</em>'],
 sub:['Close your MacBook and let your AI agents keep working. LidBrew lets it sleep one minute after the last tracked task finishes.','合上 MacBook，让 AI 继续工作。最后一项任务结束一分钟后，合盖的 Mac 就能自动睡眠。'],
