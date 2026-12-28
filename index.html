@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LidBrew — Your agents need coffee. You need sleep.</title>
+<meta name="description" content="Keep your MacBook awake for AI tasks, even with the lid closed. LidBrew restores sleep settings when the last tracked task finishes.">
+<link rel="icon" href="mark.png"><link rel="preload" href="dawn.png" as="image">
+<link rel="stylesheet" href="site.css"><script defer src="site.js"></script></head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.1.4c.1 1.6-.6 3.1-1.5 4.1-1 1.1-2.5 1.9-4 1.8-.2-1.6.6-3.1 1.5-4.1C14 1.2 15.7.4 17.1.4ZM21.8 17.4c-.5 1.3-1 2.4-1.9 3.6-1.1 1.5-2.1 2.9-3.9 2.9-1.4 0-2-1-4.1-1s-2.8 1-4.1 1c-1.7 0-3-1.8-4-3.3C1 16.5.5 11.3 3 8.5c1.3-1.5 3-2.1 4.5-2.1 1.8 0 3.1 1.1 4.4 1.1 1.1 0 3-1.2 5-1.2 1.7 0 3.5.8 4.6 2.3-4 2.2-3.4 7.4.3 8.8Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v14m-6-6 6 6 6-6M4 17v4h16v-4"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M3 9h14v5a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 6V3m4 3V3m4 3V3"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9.3 9.3 0 0 1 11 3a9.2 9.2 0 1 0 10 10Z"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+<symbol id="laptop" viewBox="0 0 24 24"><path d="M4 17V6q0-2 2-2h12q2 0 2 2v11m-19 1h22l-2 2H3z"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6Zm-4 10 3 3 5-6"/></symbol>
+</svg>
+<main>
+<div class="scene" id="top">
+<header class="wrap"><a class="brand" href="#top"><img src="mark.png" alt="">LidBrew</a>
+<nav><a href="#how" data-t="how"></a><a href="#features" data-t="features"></a><a href="#faq" data-t="faq"></a></nav>
+<div class="actions"><button id="lang"><svg><use href="#globe"/></svg><span></span></button><button class="dark small get"><span data-t="download"></span><svg><use href="#arrow"/></svg></button></div></header>
+<div class="wrap hero">
+<article>
+<div class="eyebrow"><svg><use href="#cup"/></svg><span data-t="eyebrow"></span></div>
+<h1></h1>
+<p class="sub" data-t="sub"></p>
+<div class="buttons"><button class="dark get"><svg class="apple"><use href="#apple"/></svg><span data-t="get"></span></button>
+<button id="play"><span class="playicon">▶</span><span data-t="play"></span></button></div>
+<small data-t="platform"></small>
+</article>
+<div id="preview" role="group">
+<div class="mock">
+<div class="bar"><div class="lights"><i></i><i></i><i></i></div><strong>LidBrew</strong><span class="heat">46° <svg><use href="#cup"/></svg></span></div>
+<div class="status"><div><div class="dotline"><i></i><span id="mode"></span></div><h3 id="state" aria-live="polite"></h3><div id="detail"></div></div>
+<div class="ring"><img src="mark.png" alt=""></div></div>
+<div class="tasks"><div class="cap"><span id="taskCount"></span><span id="elapsed"></span></div>
+<div class="row"><b class="codex">›_</b>Codex<span></span></div>
+<div class="row"><b class="claude">✳</b>Claude Code<span></span></div>
+<div class="row"><b class="gemini"></b>Gemini<span></span></div></div>
+<div class="footstatus"><svg><use href="#moon"/></svg><span id="policy"></span></div>
+</div>
+<div class="demoControls"><button class="back" aria-label="Previous">‹</button><div id="steps"></div><button class="forward" aria-label="Next">›</button></div>
+</div>
+</div></div>
+<div class="compat wrap"><div data-t="works"></div><div class="names"><span>Codex</span><span>Claude Code</span><span>Antigravity</span><span>Gemini</span><span data-t="doubao"></span><span>Grok Bot</span></div></div>
+<section id="how" class="wrap block">
+<div class="kicker" data-t="how"></div><h2 data-t="hook"></h2>
+<div class="story"><div id="flow"></div>
+<div class="night"><div class="stars">✦　·　✧</div><span class="nighttime">18:31</span><strong data-t="slept"></strong><div class="chart"><i style="width:48%">Grok Bot</i><i style="width:54%">Gemini</i><i style="width:73%" data-t="doubao"></i><div class="dashed">+ 69 s</div><svg><use href="#moon"/></svg></div>
+<small data-t="test"></small></div></div>
+</section>
+<section id="features" class="wrap block"><div class="kicker" data-t="features"></div><h2 data-t="tools"></h2><div class="grid" id="cards"></div></section>
+<section id="faq" class="wrap block"><h2 data-t="faq"></h2><div id="questions"></div></section>
+<section class="end"><h2 data-t="final"></h2><button class="dark get"><svg class="apple"><use href="#apple"/></svg><span data-t="get"></span></button><small data-t="platform"></small></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img src="mark.png" alt="">LidBrew</a><span>© 2026 Montane</span><a href="#top" data-t="top"></a></footer>
+<dialog aria-labelledby="installer"><button id="close" aria-label="Close">×</button><img src="mark.png" width="76" alt=""><h3 id="installer" data-t="get"></h3><p data-t="install"></p><p class="warning" data-t="sign"></p>
+<a class="dark" href="LidBrew-2.4.1-universal.dmg" download><svg><use href="#arrow"/></svg><span data-t="dmg"></span></a><a class="hash" href="SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></dialog>
+</body></html>
