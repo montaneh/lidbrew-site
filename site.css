@@ -158,5 +158,5 @@ h1{font-size:12vw;margin:18px 0}.mock{padding:17px 15px}.status{padding:22px 0 2
  .scenes figcaption{padding:18px 6% 20px}
 }
 .scenes .lid-note small{display:inline;margin:0;font-size:.91em}
-:lang(zh) .scenes .lid-note{font-size:clamp(13px,1vw,14px);letter-spacing:-.025em;text-wrap:wrap}
-@media(min-width:1150px){.scenes .lid-note:lang(zh){margin-inline:-2.27%}}
+.scenes .lid-note{font-size:clamp(13px,1vw,14px);letter-spacing:-.025em;text-wrap:wrap}
+@media(min-width:1150px){.scenes .lid-note{margin-inline:-2.27%}}
