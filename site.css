@@ -143,7 +143,7 @@ h1{font-size:12vw;margin:18px 0}.mock{padding:17px 15px}.status{padding:22px 0 2
 .scenes figure+figure{background:linear-gradient(145deg,#edfaf4,#c9ecde);color:#153e35}
 .scenes figure figcaption>span{display:inline-block;margin:0 0 14px;font-size:13px;font-weight:600;background:#ffffffbc;border-radius:24px;padding:5px 14px}
 .scenes figure+figure figcaption>span{background:#216b57;color:white}
-.scenes .comic{aspect-ratio:1.515;background:url(coffee-break.webp) 0 0/200.6% auto no-repeat}
+.scenes .comic{aspect-ratio:1.515;background:url(before-after.webp) 0 0/200.6% auto no-repeat}
 .duo figure+figure .comic{background-position:100% 0}
 .duo+.duo .comic{background-position:0 100%}
 .duo+.duo figure+figure .comic{background-position:100% 100%}
