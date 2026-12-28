@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>LidBrew</title>
         <sparkle:bundleIdentifier>com.montaneh.LidKeeper</sparkle:bundleIdentifier>
         <item>
-            <title>2.4.3</title>
-            <pubDate>Mon, 28 Dec 2026 19:15:58 +0800</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>2.4.3</sparkle:shortVersionString>
+            <title>2.4.4</title>
+            <pubDate>Mon, 28 Dec 2026 19:29:32 +0800</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>2.4.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://montaneh.github.io/lidbrew-site/LidBrew-2.4.3-universal.dmg" length="6826496" type="application/octet-stream" sparkle:edSignature="5t45paRY8Pj4J18CQdURJTnRJcKNlA/Oj5c7nEw2j5nDWNPSbFwUiYFeYyx8RussXXLoiVYxYRfOBPaqboxxAQ=="></enclosure>
+            <enclosure url="https://montaneh.github.io/lidbrew-site/LidBrew-2.4.4-universal.dmg" length="6840320" type="application/octet-stream" sparkle:edSignature="FP7qYwUfnDrCrvmte9WZIoLv05FBM3PsZxKvaTSH0vHN/qW+8kU9RbyjIeWagY7/51pobTDOAd7icJVRthQIBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ypMIKAZ/IMjLfJWy7gywx0S3YYe2+UB7Uv4CgdjToQvWOyZl9MnqWmlGjMeOUwTO2eZrP8WdyDG+z1RWaOnlAA==
+edSignature: UccANHBY8r8XDbhFosUy4GzAN3oX4HiuGKRwv4fOvOVufe5ySO4I8pVHdlEXJUWYo8f/9jY2gPHPMst8tJPEBg==
 length: 1112
 -->
