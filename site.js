@@ -3,7 +3,7 @@ const copy={
 how:['How it works','工作原理'],features:['Features','功能'],faq:['FAQ','常见问题'],download:['Download','下载'],get:['Download for Mac','下载 Mac 版'],play:['See it in action','观看演示'],eyebrow:['A menu bar app for Mac','Mac 菜单栏工具'],
 headline:['Your agents<br>need coffee.<br><em>You need sleep.</em>','你的 AI 需要咖啡，<br><em>而你需要睡眠。</em>'],
 sub:['Close your MacBook and let your AI agents keep working. LidBrew lets it sleep one minute after the last tracked task finishes.','合上 MacBook，让 AI 继续工作。最后一项任务结束一分钟后，合盖的 Mac 就能自动睡眠。'],
-platform:['macOS 14+   ·   Apple silicon & Intel   ·   v2.4.1','macOS 14+   ·   Apple 芯片和 Intel   ·   v2.4.1'],
+platform:['macOS 14+   ·   Apple silicon & Intel   ·   v2.4.2','macOS 14+   ·   Apple 芯片和 Intel   ·   v2.4.2'],
 works:['Works with','支持的客户端'],doubao:['Doubao','豆包'],hook:['Who knows how long a task will take?','这次任务要跑多久？不用猜。'],
 flow:[[
 ['Start a task as usual.','Leave LidBrew in your menu bar. Automatic mode is on by default. It keeps your Mac awake when it detects work from a connected agent.'],
@@ -26,7 +26,7 @@ cards:[[
 ['照看电量与温度','默认仅接电运行。允许使用电池时，电量降至 20% 会停止守护。在可读取温度的 Mac 上，默认温度上限为 85°C。']
 ]],
 questions:[[
-['Can I hide LidBrew from the Dock?', 'Close the last window or choose Keep in Menu Bar Only. Protection continues. Click the coffee cup and choose Open LidBrew to bring it back. Quit ends protection.'],
+['Can I hide LidBrew from the Dock?', 'Close the last window and choose Keep in Menu Bar, or select Keep in Menu Bar Only from More. Protection continues. Click the coffee cup and choose Open LidBrew to bring it back. Quit ends protection.'],
 ['How do I get updates?', 'In Settings & History → Startup & updates, enable automatic checks and downloads, or choose Check for Updates. LidBrew waits until protection ends before relaunching.'],
 ['How do I install or remove LidBrew?','Drag LidBrew from the DMG to Applications. No Terminal or developer tools are needed. Choose Open at login in Settings if you want it to launch with your Mac. Uninstall LidBrew in Settings disconnects client integrations, removes LidBrew settings and history, and moves the app to Trash.'],
 ['Which AI clients can I use?','Codex works directly with local sessions. Connect Claude Code or Antigravity in Settings, then restart the client. Gemini, Doubao and Grok Bot desktop tracking is experimental. Enable each in Apps. Each desktop client counts as one activity.'],
@@ -37,7 +37,7 @@ questions:[[
 ['Can I put my MacBook in a bag?','Never pack a running MacBook. Keep it on a hard, ventilated surface. LidBrew cannot detect a bag. Stop protection and confirm normal sleep settings are restored before packing.'],
 ['Why does closed-lid mode need permission?','Keeping a closed MacBook awake temporarily changes system sleep settings. You can approve a manual session or set up one-time authorization for automatic use. Open-lid mode needs no administrator approval.']
 ],[
-['能只保留菜单栏图标吗？','关闭最后一个窗口，或在「更多」里选择「仅在菜单栏运行」，守护会继续。点击菜单栏咖啡杯，选择「打开控制窗口」即可恢复。退出应用才会结束守护。'],
+['能只保留菜单栏图标吗？','关闭最后一个窗口时选择「仅在菜单栏运行」，或在「更多」里选择「仅在菜单栏运行」，守护会继续。点击菜单栏咖啡杯，选择「打开控制窗口」即可恢复。退出应用才会结束守护。'],
 ['如何更新？','在「设置与任务历史 → 启动与更新」开启自动检查和自动下载，也可以点「检查更新」。守护期间会推迟重启。'],
 ['怎么安装和卸载？','打开 DMG，把 LidBrew 拖入「应用程序」，无需终端或开发工具。需要随 Mac 启动时，可在设置开启「登录时启动」。选择「卸载 LidBrew」会断开客户端、清理设置和历史，并把应用移至废纸篓。'],
 ['支持哪些 AI 客户端？','Codex 本地任务可直接识别。Claude Code 和 Antigravity 需在设置中连接后重启客户端。Gemini、豆包、Grok Bot 桌面版为实验性支持，需在「客户端」分别开启，每个应用最多计为一项。'],
@@ -51,7 +51,7 @@ questions:[[
 final:['Let your Mac take the night shift.','今晚，让 Mac 值夜班。'],top:['Back to top ↑','回到顶部 ↑'],
 install:['One DMG for Apple silicon and Intel Macs running macOS 14 or later. Open the disk image, drag LidBrew to Applications, then launch it from there.','适用于 macOS 14 及以上的 Apple 芯片和 Intel Mac。打开 DMG，将 LidBrew 拖到右侧的「应用程序」，再从「应用程序」启动。'],
 sign:['Preview build · Locally signed, not notarized by Apple. macOS may block it. Only open software you trust.','预览版采用本地签名，尚未经 Apple 公证，macOS 可能阻止打开。请仅运行你信任的软件。'],
-dmg:['Download DMG · v2.4.1','下载 DMG · v2.4.1'],
+dmg:['Download DMG · v2.4.2','下载 DMG · v2.4.2'],
 states:[[
 ['Automatic mode','Safe to close the lid','Plugged in · Unlimited','Sleep after all tasks finish','00:24:16'],
 ['Lid closed','Still working','Waiting for Gemini','Your Mac stays awake','00:25:43'],
