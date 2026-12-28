@@ -3,7 +3,7 @@ const copy={
 contrast:['Before & after','使用前后'],
 sceneTitle:['Your AI is busy. You can step away.','AI 还在忙，你可以先走开。'],
 before:['Before LidBrew','没有 LidBrew'],after:['With LidBrew','有了 LidBrew'],
-wedge:['Both hands on the Mac.','两只手，都得捧着 Mac。'],
+wedge:['Both hands on the Mac.','端着Mac，走到哪儿都不敢合'],
 wedgeLine:['“My agent’s still coding. I’m afraid to close the lid, even to cross the café.”','「AI 还在写代码。就走这几步，我也不敢合盖。」'],
 snap:['One hand free for coffee.','终于腾出手，拿杯咖啡。'],
 snapLine:['“LidBrew gives me the go-ahead. I close the lid and my agent keeps coding.”','「看到『可以合盖』，咔哒一声。电脑合上了，AI 还在写。」'],
