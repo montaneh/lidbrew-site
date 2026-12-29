@@ -14,7 +14,7 @@
 <meta property="og:image:alt" content="LidBrew 让 Mac 合盖后继续运行已跟踪的 AI 任务。">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://montaneh.github.io/lidbrew-site/share-zh.png">
 <meta name="twitter:title" content="怎样合盖运行 Claude Code？ · LidBrew"><meta name="twitter:description" content="先连接 Claude Code，重启客户端，再发起一项新任务确认识别。任务连接负责识别工作，合盖授权负责让 Mac 保持唤醒。">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/zh/guides/claude-code/#page","url":"https://montaneh.github.io/lidbrew-site/zh/guides/claude-code/","name":"怎样合盖运行 Claude Code？ · LidBrew","description":"先连接 Claude Code，重启客户端，再发起一项新任务确认识别。任务连接负责识别工作，合盖授权负责让 Mac 保持唤醒。","inLanguage":"zh-CN","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"}},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"LidBrew 是开源 Mac 菜单栏工具。授权后可合盖运行 Codex 和 Claude Code。默认充电时随时在线，方便从手机连接。也可选择任务结束后睡眠。支持 Apple 芯片和 Intel。","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.5.1","downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.5.1-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"},"author":{"@type":"Person","name":"Montane","url":"https://montaneh.github.io/"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/zh/guides/claude-code/#page","url":"https://montaneh.github.io/lidbrew-site/zh/guides/claude-code/","name":"怎样合盖运行 Claude Code？ · LidBrew","description":"先连接 Claude Code，重启客户端，再发起一项新任务确认识别。任务连接负责识别工作，合盖授权负责让 Mac 保持唤醒。","inLanguage":"zh-CN","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"}},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"LidBrew 是开源 Mac 菜单栏工具。授权后可合盖运行 Codex 和 Claude Code。默认充电时随时在线，方便从手机连接。也可选择任务结束后睡眠。支持 Apple 芯片和 Intel。","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.5.2","downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.5.2-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"},"author":{"@type":"Person","name":"Montane","url":"https://montaneh.github.io/"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
 <script>
 (() => {
   const params = new URLSearchParams(location.search);
@@ -48,7 +48,7 @@
 
       <div class="reading"><a class="kicker" href="../../#guides">← 指南 / Claude Code</a>
       <h1>怎样合盖运行 Claude Code？</h1><p>先连接 Claude Code，重启客户端，再发起一项新任务确认识别。任务连接负责识别工作，合盖授权负责让 Mac 保持唤醒。</p>
-      <small>源码核对于 2026 年 12 月 29 日 · LidBrew 2.5.1</small></div></div>
+      <small>源码核对于 2026 年 12 月 29 日 · LidBrew 2.5.2</small></div></div>
       <main><article class="reading">
       <section><h2>连接并验证</h2><ol><li>先将 LidBrew 放进「应用程序」。在「设置与任务历史 → 权限与连接 → Claude Code」点「连接」。</li><li>重启 Claude Code，保留 LidBrew 的自动守护。发送一条新指令，确认任务列表出现 Claude Code，结束后再查看历史。</li><li>给 Mac 充电。在主界面打开「合盖后继续运行」，首次使用时按提示完成一次管理员授权。任务运行中也能切换，切换时请保持开盖。</li><li>发起要继续运行的任务。 核对每项本地任务，等到显示「可以合盖了」。按 ⌃⌘Q 锁屏后合盖，让 Mac 留在通风的硬质桌面上。</li></ol></section>
 <section><h2>连接会写入什么？</h2><div>LidBrew 会向 <code>~/.claude/settings.json</code> 添加钩子。收到指令时开始跟踪，工具返回时更新进度，停止或中断时结束。事件文件只保存会话标识、事件类型和时间。任务结束不代表代码已通过测试。</div></section>
@@ -57,7 +57,7 @@
       <aside>装包前请结束守护并确认 Mac 已睡眠。LidBrew 无法检测电脑是否已装包。</aside>
       <div class="refs">查看源码 · <a href="https://github.com/montaneh/lidbrew/blob/7dbf4fd42812cb2f7540583c0187030e5d75adc8/Integration.swift#L5-L27">Integration.swift ↗</a> <a href="https://github.com/montaneh/lidbrew/blob/7dbf4fd42812cb2f7540583c0187030e5d75adc8/Settings.swift#L98-L115">Settings.swift ↗</a></div>
       <div class="start"><a class="dark get" href="../../#install">下载 Mac 版</a><a href="https://github.com/montaneh/lidbrew/blob/main/README.zh-CN.md#从源码构建">从源码构建 ↗</a></div>
-      <small>macOS 14+   ·   Apple 芯片和 Intel   ·   v2.5.1</small></article><section id="guides" class="wrap block"><div class="kicker">指南</div><h2>继续阅读</h2><div class="tiles"><a class="tile" href="../../guides/codex/"><strong>Codex<span aria-hidden="true">↗</span></strong><span>直接识别本地会话，合盖前先核对任务。</span></a>
+      <small>macOS 14+   ·   Apple 芯片和 Intel   ·   v2.5.2</small></article><section id="guides" class="wrap block"><div class="kicker">指南</div><h2>继续阅读</h2><div class="tiles"><a class="tile" href="../../guides/codex/"><strong>Codex<span aria-hidden="true">↗</span></strong><span>直接识别本地会话，合盖前先核对任务。</span></a>
 <a class="tile" href="../../tests/sleep/"><strong>睡眠测试<span aria-hidden="true">↗</span></strong><span>拆解 60 秒倒计时，看看第 59 秒来了新任务会怎样。</span></a>
 <a class="tile" href="../../compatibility/"><strong>兼容性<span aria-hidden="true">↗</span></strong><span>对照六款客户端的识别方式与限制。</span></a></div></section></main>
 <footer class="wrap"><a class="brand" href="../../"><img src="../../../mark.png" alt=""><div>LidBrew<small>© 2026 Montane</small></div></a>
@@ -65,7 +65,7 @@
 <a href="https://github.com/montaneh/lidbrew/blob/main/RELEASES.md">版本说明</a><a href="../../#permissions">权限</a><a href="../../#remove">卸载</a></div>
 <a class="author" href="https://montaneh.github.io/?lang=zh#connect" target="_blank" rel="noopener noreferrer">联系作者 Montane <span aria-hidden="true">↗</span></a><a href="#top">回到顶部 ↑</a></footer>
 <dialog aria-labelledby="installer"><button id="close" aria-label="关闭">×</button><img src="../../../mark.png" width="76" alt=""><h3 id="installer">下载 Mac 版</h3><p>适用于 macOS 14 及以上的 Apple 芯片和 Intel Mac。打开 DMG，将 LidBrew 拖到右侧的「应用程序」，再从「应用程序」启动。</p><p class="warning">预览版采用本地签名，尚未经 Apple 公证，macOS 可能阻止打开。请仅运行你信任的软件。</p>
-<a class="dark" href="https://lidbrew-downloads.sedanhmt.workers.dev/site/zh/LidBrew-2.5.1-universal.dmg" download referrerpolicy="no-referrer"><svg><use href="#arrow"/></svg><span>下载 DMG · v2.5.1</span></a>
-<div class="refs hash"><a href="../../../LidBrew-2.5.1-universal.dmg" download>备用下载</a><a href="../../../SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></div></dialog>
+<a class="dark" href="https://lidbrew-downloads.sedanhmt.workers.dev/site/zh/LidBrew-2.5.2-universal.dmg" download referrerpolicy="no-referrer"><svg><use href="#arrow"/></svg><span>下载 DMG · v2.5.2</span></a>
+<div class="refs hash"><a href="../../../LidBrew-2.5.2-universal.dmg" download>备用下载</a><a href="../../../SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></div></dialog>
 
 </body></html>
