@@ -237,3 +237,43 @@ footer{gap:18px;flex-wrap:wrap}
   .end .refs{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Live preview of the two Automatic mode controls. */
+.standby{display:grid;grid-template-columns:45% minmax(0,1fr);align-items:center;gap:6%}
+.standby .kicker{display:flex;align-items:center;gap:7px;color:var(--jade)}
+.standby h2{font-size:clamp(38px,4.1vw,59px);margin:20px 0 24px;line-height:1.13}
+.standbyCopy p{max-width:31em;font-size:clamp(16px,1.3vw,19px);margin:0 0 16px;color:#344e44}
+.standbyCopy small{max-width:38em;line-height:1.65;color:#5c6b63}
+.switchFrame{padding:clamp(22px,3.3vw,52px);border-radius:32px;background:radial-gradient(ellipse at 89% 18%,#a5e7cf,transparent 60%),radial-gradient(ellipse at 8% 100%,#ffdeaf,transparent 60%),linear-gradient(120deg,#f4f4e7,#d3efe9);box-shadow:inset 0 0 0 1px #27483808}
+.switchPanel{padding:24px 26px;background:linear-gradient(130deg,#ffffffd9,#ffffffac);border:1px solid white;border-radius:25px;box-shadow:0 16px 32px -19px #305e4e4a,inset 0 1px 4px #fff}
+.switchHeader,.switchPanel label{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.switchHeader{margin-bottom:8px;font-size:18px;letter-spacing:-.025em}
+.switchHeader span{font-size:12px;color:var(--jade);letter-spacing:0}
+.switchPanel label{padding:17px 0;cursor:pointer}
+.switchPanel label+label{border-top:1px solid var(--line)}
+.switchPanel label span{flex:1;font-size:15px}
+.switchPanel label small{margin-top:2px;color:#53675e}
+.switchPanel svg{color:var(--jade);width:34px;height:34px;padding:6px;background:#9cdac33b;border-radius:50%}
+.switchPanel input{margin:0;appearance:none;width:43px;height:26px;padding:3px;border-radius:18px;background:#b5beb9;box-shadow:inset 0 1px 3px #16332d1a;cursor:pointer;flex:none}
+.switchPanel input:checked{background:#35ae90}
+.switchPanel input:focus-visible{outline:3px solid #276a60;outline-offset:3px}
+.switchPanel input:before{content:"";display:block;width:20px;height:20px;background:white;box-shadow:0 1px 4px #294f3f40;border-radius:50%;transition:transform .2s}
+.switchPanel input:checked:before{transform:translateX(17px)}
+.switchPanel output{display:block;margin-top:5px;padding:13px 16px;min-height:5.1em;border-radius:15px;font-size:14px;line-height:1.6;color:#205746;background:#daf3e9}
+@media(max-width:1050px){
+  .standby{gap:4%;grid-template-columns:44% minmax(0,1fr)}
+  .switchFrame{padding:18px}
+  .switchPanel{padding:18px}
+  .switchPanel label{gap:8px}
+}
+@media(max-width:830px){
+  .standby{grid-template-columns:1fr;gap:26px}
+  .standby h2{margin:12px 0 18px;font-size:clamp(34px,7.7vw,47px)}
+  .switchFrame{padding:clamp(12px,4.5vw,32px);border-radius:26px}
+  .switchPanel{padding:18px 16px;border-radius:19px}
+  .switchPanel label small{font-size:12px}
+  .switchPanel output{min-height:6.5em}
+  :lang(zh-CN) .switchPanel output{min-height:5.1em}
+}
+@media(max-width:390px){.switchPanel svg{display:none}.switchPanel label span{font-size:14px}.switchHeader{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.switchPanel input:before{transition:none}}

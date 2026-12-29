@@ -2,19 +2,19 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>What if a new task starts one second before sleep? · LidBrew</title>
-<meta name="description" content="A new tracked task cancels the countdown. LidBrew waits for a full minute of inactivity after the last task ends again, then checks the lid before requesting sleep.">
+<meta name="description" content="Turn off Stay online to test task-based sleep. A new tracked task cancels the countdown. LidBrew waits for a full minute of inactivity after the last task ends again, then checks the lid before requesting sleep.">
 <link rel="canonical" href="https://montaneh.github.io/lidbrew-site/tests/sleep/">
 <link rel="alternate" hreflang="en" href="https://montaneh.github.io/lidbrew-site/tests/sleep/">
 <link rel="alternate" hreflang="zh-Hans" href="https://montaneh.github.io/lidbrew-site/zh/tests/sleep/">
 <link rel="alternate" hreflang="x-default" href="https://montaneh.github.io/lidbrew-site/tests/sleep/">
 <meta property="og:site_name" content="LidBrew"><meta property="og:type" content="article">
 <meta property="og:locale" content="en_US"><meta property="og:url" content="https://montaneh.github.io/lidbrew-site/tests/sleep/">
-<meta property="og:title" content="What if a new task starts one second before sleep? · LidBrew"><meta property="og:description" content="A new tracked task cancels the countdown. LidBrew waits for a full minute of inactivity after the last task ends again, then checks the lid before requesting sleep.">
+<meta property="og:title" content="What if a new task starts one second before sleep? · LidBrew"><meta property="og:description" content="Turn off Stay online to test task-based sleep. A new tracked task cancels the countdown. LidBrew waits for a full minute of inactivity after the last task ends again, then checks the lid before requesting sleep.">
 <meta property="og:image" content="https://montaneh.github.io/lidbrew-site/share-en.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="LidBrew for Mac. Tracked AI tasks run with the lid closed.">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://montaneh.github.io/lidbrew-site/share-en.png">
-<meta name="twitter:title" content="What if a new task starts one second before sleep? · LidBrew"><meta name="twitter:description" content="A new tracked task cancels the countdown. LidBrew waits for a full minute of inactivity after the last task ends again, then checks the lid before requesting sleep.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/tests/sleep/#page","url":"https://montaneh.github.io/lidbrew-site/tests/sleep/","name":"What if a new task starts one second before sleep? · LidBrew","description":"A new tracked task cancels the countdown. LidBrew waits for a full minute of inactivity after the last task ends again, then checks the lid before requesting sleep.","inLanguage":"en","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"}},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"Keep your MacBook awake while tracked AI tasks run. Once they finish, LidBrew requests sleep if the lid is closed. Download the DMG or build from source.","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.4.5","downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.4.5-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
+<meta name="twitter:title" content="What if a new task starts one second before sleep? · LidBrew"><meta name="twitter:description" content="Turn off Stay online to test task-based sleep. A new tracked task cancels the countdown. LidBrew waits for a full minute of inactivity after the last task ends again, then checks the lid before requesting sleep.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/tests/sleep/#page","url":"https://montaneh.github.io/lidbrew-site/tests/sleep/","name":"What if a new task starts one second before sleep? · LidBrew","description":"Turn off Stay online to test task-based sleep. A new tracked task cancels the countdown. LidBrew waits for a full minute of inactivity after the last task ends again, then checks the lid before requesting sleep.","inLanguage":"en","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"}},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"Run Codex and Claude Code with your MacBook closed. Stay online between tasks while plugged in, or let your Mac sleep after work. Download the universal DMG.","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.5.0","downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.5.0-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
 <script>
 (() => {
   const params = new URLSearchParams(location.search);
@@ -29,9 +29,9 @@
 </script>
 <link rel="icon" href="../../mark.png">
 
-<link rel="stylesheet" href="../../site.css?v=10">
-<noscript><style>#play,.demoControls{display:none}</style></noscript>
-<script defer src="../../site.js?v=10"></script></head>
+<link rel="stylesheet" href="../../site.css?v=11">
+<noscript><style>#play,.demoControls,#try-controls{display:none}</style></noscript>
+<script defer src="../../site.js?v=11"></script></head>
 <body><svg style="display:none" xmlns="http://www.w3.org/2000/svg">
 <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.1.4c.1 1.6-.6 3.1-1.5 4.1-1 1.1-2.5 1.9-4 1.8-.2-1.6.6-3.1 1.5-4.1C14 1.2 15.7.4 17.1.4ZM21.8 17.4c-.5 1.3-1 2.4-1.9 3.6-1.1 1.5-2.1 2.9-3.9 2.9-1.4 0-2-1-4.1-1s-2.8 1-4.1 1c-1.7 0-3-1.8-4-3.3C1 16.5.5 11.3 3 8.5c1.3-1.5 3-2.1 4.5-2.1 1.8 0 3.1 1.1 4.4 1.1 1.1 0 3-1.2 5-1.2 1.7 0 3.5.8 4.6 2.3-4 2.2-3.4 7.4.3 8.8Z"/></symbol>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v14m-6-6 6 6 6-6M4 17v4h16v-4"/></symbol>
@@ -43,11 +43,12 @@
 <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6Zm-4 10 3 3 5-6"/></symbol>
 </svg>
 <div class="guideTop" id="top"><header class="wrap"><a class="brand" href="../../"><img src="../../mark.png" alt="">LidBrew</a>
-<nav><a href="../../#how">How it works</a><a href="../../#guides">Guides</a><a href="../../#faq">FAQ</a></nav>
+<nav><a href="../../#stay-online">Stay online</a><a href="../../#how">How it works</a><a href="../../#guides">Guides</a><a href="../../#faq">FAQ</a></nav>
 <div class="actions"><a id="lang" lang="zh-CN" href="../../zh/tests/sleep/"><svg><use href="#globe"/></svg><span>中文</span></a><a class="dark small get" href="../../#install"><span>Download</span><svg><use href="#arrow"/></svg></a></div></header>
+
       <div class="reading"><a class="kicker" href="../../#guides">← Guides / Sleep test</a>
-      <h1>What if a new task starts one second before sleep?</h1><p>A new tracked task cancels the countdown. LidBrew waits for a full minute of inactivity after the last task ends again, then checks the lid before requesting sleep.</p>
-      <small>Source reviewed Dec 29, 2026 · LidBrew 2.4.4</small></div></div>
+      <h1>What if a new task starts one second before sleep?</h1><p>Turn off Stay online to test task-based sleep. A new tracked task cancels the countdown. LidBrew waits for a full minute of inactivity after the last task ends again, then checks the lid before requesting sleep.</p>
+      <small>Source reviewed Dec 29, 2026 · LidBrew 2.5.0</small></div></div>
       <main><article class="reading">
       <section><h2>Two clients, three tasks, one clock</h2><div>These are simulated times in the Swift tests. The clock starts at zero. No Mac goes to sleep during this test.<table><tr><th scope="col">Time</th><th scope="col">Active</th><th scope="col">Event</th></tr><tr><th scope="row">1 → 3 s</th><td>1 → 2</td><td>Claude Code starts, then Codex joins.</td></tr><tr><th scope="row">4 s</th><td>1</td><td>Claude Code stops. Codex is still busy.</td></tr><tr><th scope="row">5 s</th><td>0</td><td>Codex finishes. The countdown starts.</td></tr><tr><th scope="row">64 s</th><td>1</td><td>59 seconds in, a new Claude Code task cancels the wait.</td></tr><tr><th scope="row">66 s</th><td>0</td><td>The new task is interrupted. A fresh countdown starts.</td></tr><tr><th scope="row">125 s</th><td>0</td><td>Only 59 seconds have passed. Keep waiting.</td></tr><tr><th scope="row">126 s</th><td>0</td><td>The full minute has elapsed. Proceed to the final checks.</td></tr></table></div></section>
 <section><h2>When can macOS receive a sleep request?</h2><div>The policy test covers 36 combinations of lid state (open, closed or unknown), completion, restored settings and 0, 1 or 2 active tasks. Only confirmed completion, restored settings, zero active tasks and a closed lid pass together. The app also rechecks desktop signals. An unreadable enabled app can prevent an explicit sleep request.</div></section>
@@ -55,11 +56,11 @@
 <section><h2>Reproduce the policy test</h2><div>From the linked source snapshot on a Mac with the Swift compiler, run these commands in the project folder.<pre><code>mkdir -p build
 swiftc Protection.swift Clients.swift Integration.swift Checks.swift -o build/sleep-checks
 build/sleep-checks</code></pre></div></section>
-<section><h2>Verify a real run separately</h2><ol><li>Record power source, app and OS versions. Start two short tasks and verify both appear. Lock and close only after LidBrew says it is safe.</li><li>After reopening, compare the last end time in History with the system sleep entry from <code>pmset -g log</code>. A display-off event or a request alone cannot confirm sleep. Keep raw logs private.</li><li>Repeat with the lid open. Expect settings to return to normal without an explicit sleep request. Normal idle sleep can still occur.</li></ol></section>
+<section><h2>Verify a real run separately</h2><ol><li>Turn off Stay online. Record power source, app and OS versions. Start two short tasks and verify both appear. Lock and close only after LidBrew says it is safe.</li><li>After reopening, compare the last end time in History with the system sleep entry from <code>pmset -g log</code>. A display-off event or a request alone cannot confirm sleep. Keep raw logs private.</li><li>Repeat with the lid open. Expect settings to return to normal without an explicit sleep request. Normal idle sleep can still occur.</li></ol></section>
       <aside>Before packing your MacBook, stop protection and confirm it has gone to sleep. LidBrew cannot detect a bag.</aside>
-      <div class="refs">Source · <a href="https://github.com/montaneh/lidbrew/blob/d2c72824a3b21871a006308128297ac85ea6ffcc/Checks.swift#L60-L103">Checks.swift ↗</a> <a href="https://github.com/montaneh/lidbrew/blob/d2c72824a3b21871a006308128297ac85ea6ffcc/Protection.swift#L137-L147">Protection.swift ↗</a> <a href="https://github.com/montaneh/lidbrew/blob/d2c72824a3b21871a006308128297ac85ea6ffcc/main.swift#L375-L396">main.swift ↗</a></div>
+      <div class="refs">Source · <a href="https://github.com/montaneh/lidbrew/blob/066f42ba8d42d4943dd5ff7426212adc144eaab1/Checks.swift#L60-L103">Checks.swift ↗</a> <a href="https://github.com/montaneh/lidbrew/blob/066f42ba8d42d4943dd5ff7426212adc144eaab1/Protection.swift#L137-L147">Protection.swift ↗</a> <a href="https://github.com/montaneh/lidbrew/blob/066f42ba8d42d4943dd5ff7426212adc144eaab1/main.swift#L441-L465">main.swift ↗</a> <a href="https://github.com/montaneh/lidbrew/blob/066f42ba8d42d4943dd5ff7426212adc144eaab1/main.swift#L477-L503">main.swift ↗</a></div>
       <div class="start"><a class="dark get" href="../../#install">Download for Mac</a><a href="https://github.com/montaneh/lidbrew#build-from-source">Build from source ↗</a></div>
-      <small>macOS 14+   ·   Apple silicon & Intel   ·   v2.4.5</small></article><section id="guides" class="wrap block"><div class="kicker">Guides</div><h2>Read next</h2><div class="tiles"><a class="tile" href="../../guides/codex/"><strong>Codex<span aria-hidden="true">↗</span></strong><span>Track local sessions without a plug-in.</span></a>
+      <small>macOS 14+   ·   Apple silicon & Intel   ·   v2.5.0</small></article><section id="guides" class="wrap block"><div class="kicker">Guides</div><h2>Read next</h2><div class="tiles"><a class="tile" href="../../guides/codex/"><strong>Codex<span aria-hidden="true">↗</span></strong><span>Track local sessions without a plug-in.</span></a>
 <a class="tile" href="../../guides/claude-code/"><strong>Claude Code<span aria-hidden="true">↗</span></strong><span>Connect local hooks and check your first task.</span></a>
 <a class="tile" href="../../compatibility/"><strong>Compatibility<span aria-hidden="true">↗</span></strong><span>Compare six clients, required permissions and limits.</span></a></div></section></main>
 <footer class="wrap"><a class="brand" href="../../"><img src="../../mark.png" alt="">LidBrew</a>
@@ -67,6 +68,6 @@ build/sleep-checks</code></pre></div></section>
 <a href="https://github.com/montaneh/lidbrew/blob/main/RELEASES.md">Release notes</a><a href="../../#permissions">Permissions</a><a href="../../#remove">Uninstall</a></div>
 <span>© 2026 Montane</span><a href="#top">Back to top ↑</a></footer>
 <dialog aria-labelledby="installer"><button id="close" aria-label="Close">×</button><img src="../../mark.png" width="76" alt=""><h3 id="installer">Download for Mac</h3><p>One DMG for Apple silicon and Intel Macs running macOS 14 or later. Open the disk image, drag LidBrew to Applications, then launch it from there.</p><p class="warning">Preview build · Locally signed, not notarized by Apple. macOS may block it. Only open software you trust.</p>
-<a class="dark" href="../../LidBrew-2.4.5-universal.dmg" download><svg><use href="#arrow"/></svg><span>Download DMG · v2.4.5</span></a><a class="hash" href="../../SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></dialog>
+<a class="dark" href="../../LidBrew-2.5.0-universal.dmg" download><svg><use href="#arrow"/></svg><span>Download DMG · v2.5.0</span></a><a class="hash" href="../../SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></dialog>
 
 </body></html>

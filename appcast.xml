@@ -5,18 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>LidBrew</title>
         <sparkle:bundleIdentifier>com.montaneh.LidKeeper</sparkle:bundleIdentifier>
         <item>
-            <title>2.4.5</title>
-            <pubDate>Tue, 29 Dec 2026 09:29:56 +0800</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>2.4.5</sparkle:shortVersionString>
+            <title>2.5.0</title>
+            <pubDate>Tue, 29 Dec 2026 15:07:41 +0800</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><strong>Know when to close your MacBook.</strong> The main window and menu bar now tell you when it’s safe to close the lid, when to keep it open, and when there are no tasks left. If LidBrew can’t confirm protection, it explains what to check.</p>
-<p lang="zh-Hans"><strong>现在能不能合盖，一眼就知道。</strong>主窗口和菜单栏会显示「可以合盖了」「请暂时不要合盖」或「暂无任务，可以合盖休息」。如果无法确认守护已生效，LidBrew 会告诉你该检查什么。</p>
+            <description><![CDATA[<p><strong>Stay online between tasks.</strong> In Automatic mode, your Mac now stays awake by default while plugged in, even after your last task ends. You can lock the screen or turn off the display and connect later from your phone if remote access is already set up.</p>
+<p>Prefer sleep after work? Turn off <strong>Stay online</strong>. For standby on battery, turn off <strong>Power adapter only</strong> for this launch. Protection stops at 20% on battery or if your Mac gets too hot.</p>
+<p lang="zh-Hans"><strong>新增「随时在线」，默认开启。</strong>自动守护下，充电时任务结束后 Mac 仍会保持清醒。可以锁屏或熄屏，方便稍后用手机连回已设置远程访问的 Codex。</p>
+<p lang="zh-Hans">希望任务完成后 Mac 自动睡眠？关闭「随时在线」即可。想用电池待命，关闭「仅充电时运行」，本次启动有效。使用电池时电量降至 20% 或 Mac 过热，守护会停止。</p>
 ]]></description>
-            <enclosure url="https://montaneh.github.io/lidbrew-site/LidBrew-2.4.5-universal.dmg" length="6849024" type="application/octet-stream" sparkle:edSignature="JnUPz4C0KQHwUvM2Sb1QN1KmlKk7miXsBMiR0qymKX4E6h5y3GEDNiA7Ddc3X3cgJOKJnOKmrvMeS5trgz3wDw=="></enclosure>
+            <enclosure url="https://montaneh.github.io/lidbrew-site/LidBrew-2.5.0-universal.dmg" length="6883840" type="application/octet-stream" sparkle:edSignature="WvWQQRH1CTW7Lkd1na9W0RMS/SeoMsdfu5nml8k49hKnVMpWBM4ZfNYtIOQQ68veTILJrYfSHYSoVUMCM+WpDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 2zIGjR+pi+ni0a9LnxhlsDcBfMlrk/hVhyNsTa6d5+hGksceACv2GKEAHCcwkEq626+OwDEfY+o6YpvES3IdAg==
-length: 1699
+edSignature: 2XrAhr845SG0trkEWgf/g9EWFeGHn3zKhpHhdJ1RBMC7Jcs7wLbYqWL1ERPPLkM5nc7J3/XfYKykostKhxSBDg==
+length: 2132
 -->

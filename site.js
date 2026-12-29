@@ -16,11 +16,11 @@ function demo() {
   let step=0,timer;
   function render(n){
    step=(n+4)%4;
-   const state=states[step],left=[3,1,0,0][step];
+   const state=states[step],active=[[0,1,2],[2],[],[0]][step];
    ['mode','state','detail','policy','elapsed'].forEach((id,i)=>$('#'+id).textContent=state[i]);
-   $('#taskCount').textContent=zh?'运行中 · '+left:'Active tasks · '+left;
+   $('#taskCount').textContent=(zh?'运行中 · ':'Active tasks · ')+active.length;
    all('.row span').forEach((el,i)=>{
-   const done=i<3-left;
+   const done=!active.includes(i);
    el.classList.toggle('done',done);
    el.innerHTML=done?icon('check')+(zh?'已完成':'Done'):(zh?'生成中':'Running');
    });
@@ -39,6 +39,18 @@ function demo() {
   };
 }
 if ($('#preview')) demo();
+if ($('#stay-online')) {
+  const online = $('#keep-online'), adapter = $('#only-adapter');
+  const outcomes = JSON.parse($('#outcomes').textContent);
+  function showPolicy() {
+    $('#result').textContent = outcomes[Number(online.checked)*2 + Number(adapter.checked)];
+  }
+  for (const control of [online,adapter]) {
+    control.disabled = false;
+    control.addEventListener('change',showPolicy);
+  }
+  showPolicy();
+}
 const modal = $('dialog');
 if (modal && modal.showModal) {
   all('.get').forEach(link => link.onclick = event => {

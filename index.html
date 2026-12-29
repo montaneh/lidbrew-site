@@ -2,19 +2,19 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LidBrew for Mac — Run Codex &amp; Claude Code With the Lid Closed</title>
-<meta name="description" content="Keep your MacBook awake while tracked AI tasks run. Once they finish, LidBrew requests sleep if the lid is closed. Download the DMG or build from source.">
+<meta name="description" content="Run Codex and Claude Code with your MacBook closed. Stay online between tasks while plugged in, or let your Mac sleep after work. Download the universal DMG.">
 <link rel="canonical" href="https://montaneh.github.io/lidbrew-site/">
 <link rel="alternate" hreflang="en" href="https://montaneh.github.io/lidbrew-site/">
 <link rel="alternate" hreflang="zh-Hans" href="https://montaneh.github.io/lidbrew-site/zh/">
 <link rel="alternate" hreflang="x-default" href="https://montaneh.github.io/lidbrew-site/">
 <meta property="og:site_name" content="LidBrew"><meta property="og:type" content="website">
 <meta property="og:locale" content="en_US"><meta property="og:url" content="https://montaneh.github.io/lidbrew-site/">
-<meta property="og:title" content="LidBrew for Mac — Run Codex &amp; Claude Code With the Lid Closed"><meta property="og:description" content="Keep your MacBook awake while tracked AI tasks run. Once they finish, LidBrew requests sleep if the lid is closed. Download the DMG or build from source.">
+<meta property="og:title" content="LidBrew for Mac — Run Codex &amp; Claude Code With the Lid Closed"><meta property="og:description" content="Run Codex and Claude Code with your MacBook closed. Stay online between tasks while plugged in, or let your Mac sleep after work. Download the universal DMG.">
 <meta property="og:image" content="https://montaneh.github.io/lidbrew-site/share-en.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="LidBrew for Mac. Tracked AI tasks run with the lid closed.">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://montaneh.github.io/lidbrew-site/share-en.png">
-<meta name="twitter:title" content="LidBrew for Mac — Run Codex &amp; Claude Code With the Lid Closed"><meta name="twitter:description" content="Keep your MacBook awake while tracked AI tasks run. Once they finish, LidBrew requests sleep if the lid is closed. Download the DMG or build from source.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/#page","url":"https://montaneh.github.io/lidbrew-site/","name":"LidBrew for Mac — Run Codex & Claude Code With the Lid Closed","description":"Keep your MacBook awake while tracked AI tasks run. Once they finish, LidBrew requests sleep if the lid is closed. Download the DMG or build from source.","inLanguage":"en","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"}},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"Keep your MacBook awake while tracked AI tasks run. Once they finish, LidBrew requests sleep if the lid is closed. Download the DMG or build from source.","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.4.5","downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.4.5-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
+<meta name="twitter:title" content="LidBrew for Mac — Run Codex &amp; Claude Code With the Lid Closed"><meta name="twitter:description" content="Run Codex and Claude Code with your MacBook closed. Stay online between tasks while plugged in, or let your Mac sleep after work. Download the universal DMG.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/#page","url":"https://montaneh.github.io/lidbrew-site/","name":"LidBrew for Mac — Run Codex & Claude Code With the Lid Closed","description":"Run Codex and Claude Code with your MacBook closed. Stay online between tasks while plugged in, or let your Mac sleep after work. Download the universal DMG.","inLanguage":"en","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"}},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"Run Codex and Claude Code with your MacBook closed. Stay online between tasks while plugged in, or let your Mac sleep after work. Download the universal DMG.","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.5.0","downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.5.0-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
 <script>
 (() => {
   const params = new URLSearchParams(location.search);
@@ -30,9 +30,9 @@
 <link rel="icon" href="./mark.png">
 <link rel="preload" href="./dawn-small.webp" as="image" media="(max-width:830px)">
 <link rel="preload" href="./dawn.webp" as="image" media="(min-width:831px)">
-<link rel="stylesheet" href="./site.css?v=10">
-<noscript><style>#play,.demoControls{display:none}</style></noscript>
-<script defer src="./site.js?v=10"></script></head>
+<link rel="stylesheet" href="./site.css?v=11">
+<noscript><style>#play,.demoControls,#try-controls{display:none}</style></noscript>
+<script defer src="./site.js?v=11"></script></head>
 <body><svg style="display:none" xmlns="http://www.w3.org/2000/svg">
 <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.1.4c.1 1.6-.6 3.1-1.5 4.1-1 1.1-2.5 1.9-4 1.8-.2-1.6.6-3.1 1.5-4.1C14 1.2 15.7.4 17.1.4ZM21.8 17.4c-.5 1.3-1 2.4-1.9 3.6-1.1 1.5-2.1 2.9-3.9 2.9-1.4 0-2-1-4.1-1s-2.8 1-4.1 1c-1.7 0-3-1.8-4-3.3C1 16.5.5 11.3 3 8.5c1.3-1.5 3-2.1 4.5-2.1 1.8 0 3.1 1.1 4.4 1.1 1.1 0 3-1.2 5-1.2 1.7 0 3.5.8 4.6 2.3-4 2.2-3.4 7.4.3 8.8Z"/></symbol>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v14m-6-6 6 6 6-6M4 17v4h16v-4"/></symbol>
@@ -46,33 +46,51 @@
 <main>
 <div class="scene" id="top">
 <header class="wrap"><a class="brand" href="./"><img src="./mark.png" alt="">LidBrew</a>
-<nav><a href="./#how">How it works</a><a href="./#guides">Guides</a><a href="./#faq">FAQ</a></nav>
+<nav><a href="./#stay-online">Stay online</a><a href="./#how">How it works</a><a href="./#guides">Guides</a><a href="./#faq">FAQ</a></nav>
 <div class="actions"><a id="lang" lang="zh-CN" href="./zh/"><svg><use href="#globe"/></svg><span>中文</span></a><a class="dark small get" href="./#install"><span>Download</span><svg><use href="#arrow"/></svg></a></div></header>
+
 <div class="wrap hero">
 <article>
 <div class="eyebrow"><svg><use href="#cup"/></svg><span>A menu bar app for Mac</span></div>
 <h1>Your agents<br>need coffee.<br><em>You need sleep.</em></h1>
-<p class="sub">Close your MacBook while Codex or Claude Code works. A minute after the last tracked task ends, LidBrew requests sleep if the lid is still closed.</p>
+<p class="sub">Close your MacBook and let Codex or Claude Code keep working. Stay online for the next task, or let your Mac sleep when the work is done.</p>
 <div class="buttons"><a class="dark get" href="#install"><svg class="apple"><use href="#apple"/></svg><span>Download for Mac</span></a>
 <button id="play"><span class="playicon">▶</span><span>See it in action</span></button></div>
-<small>macOS 14+   ·   Apple silicon &amp; Intel   ·   v2.4.5</small><a class="source" href="https://github.com/montaneh/lidbrew">View source on GitHub</a>
+<small>macOS 14+   ·   Apple silicon &amp; Intel   ·   v2.5.0</small><a class="source" href="https://github.com/montaneh/lidbrew">View source on GitHub</a>
 </article>
 <div id="preview" role="group" aria-label="Interactive demo with sample tasks">
 <div class="mock">
 <div class="bar"><div class="lights"><i></i><i></i><i></i></div><strong>LidBrew</strong><span class="heat">46° <svg><use href="#cup"/></svg></span></div>
-<div class="status"><div><div class="dotline"><i></i><span id="mode">Automatic mode</span></div><h3 id="state" aria-live="polite">Safe to close the lid</h3><div id="detail">Plugged in · Unlimited</div></div>
+<div class="status"><div><div class="dotline"><i></i><span id="mode">Stay online</span></div><h3 id="state" aria-live="polite">Safe to close the lid</h3><div id="detail">Plugged in · Unlimited</div></div>
 <div class="ring"><img src="./mark.png" alt=""></div></div>
 <div class="tasks"><div class="cap"><span id="taskCount">Active tasks · 3</span><span id="elapsed">00:24:16</span></div>
 <div class="row"><b class="codex">›_</b>Codex<span>Running</span></div>
 <div class="row"><b class="claude">✳</b>Claude Code<span>Running</span></div>
 <div class="row"><b class="gemini"></b>Gemini<span>Running</span></div></div>
-<div class="footstatus"><svg><use href="#moon"/></svg><span id="policy">Sleep after all tasks finish</span></div>
+<div class="footstatus"><svg><use href="#cup"/></svg><span id="policy">Stay awake between tasks</span></div>
 </div>
-<div class="demoControls"><button class="back" aria-label="Previous step">‹</button><div id="steps"><button aria-pressed="true" aria-label="Safe to close the lid" title="Safe to close the lid"></button><button aria-pressed="false" aria-label="Still working" title="Still working"></button><button aria-pressed="false" aria-label="Sleep in 60s" title="Sleep in 60s"></button><button aria-pressed="false" aria-label="Mac asleep" title="Mac asleep"></button></div><button class="forward" aria-label="Next step">›</button></div>
+<div class="demoControls"><button class="back" aria-label="Previous step">‹</button><div id="steps"><button aria-pressed="true" aria-label="Safe to close the lid" title="Safe to close the lid"></button><button aria-pressed="false" aria-label="Still working" title="Still working"></button><button aria-pressed="false" aria-label="Standing by" title="Standing by"></button><button aria-pressed="false" aria-label="Back to work" title="Back to work"></button></div><button class="forward" aria-label="Next step">›</button></div>
 </div>
 </div></div>
-<script id="states" type="application/json">[["Automatic mode","Safe to close the lid","Plugged in · Unlimited","Sleep after all tasks finish","00:24:16"],["Lid closed","Still working","Waiting for Gemini","Your Mac stays awake","00:25:43"],["Tasks finished","Sleep in 60s","All three tasks finished","New work cancels sleep","00:26:11"],["Lid closed","Mac asleep","Sleep settings restored","Demo complete · 60 seconds later","00:27:11"]]</script>
+<script id="states" type="application/json">[["Stay online","Safe to close the lid","Plugged in · Unlimited","Stay awake between tasks","00:24:16"],["Lid closed","Still working","Waiting for Gemini","Your Mac stays awake","00:25:43"],["Stay online","Standing by","All three tasks finished","Ready for your next task","00:26:11"],["Lid closed","Back to work","New Codex task from your phone","Stay awake between tasks","00:32:08"]]</script>
 <div class="wrap clients"><a href="guides/codex/"><b>Codex</b><span>Direct ↗</span></a><a href="compatibility/"><b>Claude Code · Antigravity</b><span>Connect & restart ↗</span></a><a href="compatibility/"><b>Gemini · Doubao · Grok Bot</b><span>Experimental ↗</span></a></div>
+<section class="wrap block standby" id="stay-online" aria-labelledby="standby-title">
+<div class="standbyCopy">
+<div class="kicker"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 19h2M10 5h4"/></svg><span>Stay online</span></div>
+<h2 id="standby-title">One more idea<br>on the go?</h2>
+<p>Send it to Codex from your phone. By default, LidBrew keeps your Mac awake on power, even when the last task is done. Lock the screen or turn off the display before you go.</p>
+<small>Set up remote access first. Keep Codex open and your Mac online. LidBrew can’t wake a sleeping Mac remotely.</small>
+</div>
+<div class="switchFrame">
+<div class="switchPanel" role="group" aria-labelledby="try-controls">
+<div class="switchHeader"><strong>Automatic</strong><span id="try-controls">Try the switches</span></div>
+<label><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M13 6l-5 7h4l-1 5 5-7h-4z"/></svg><span><strong>Stay online</strong><small>Stay awake even without AI tasks</small></span><input type="checkbox" role="switch" id="keep-online" checked disabled aria-label="Stay online"></label>
+<label><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3v5m8-5v5M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"/></svg><span><strong>Power adapter only</strong><small>Resets to on when LidBrew restarts</small></span><input type="checkbox" role="switch" id="only-adapter" checked disabled aria-label="Power adapter only"></label>
+<output for="keep-online only-adapter" aria-live="polite" aria-atomic="true" id="result">By default, your Mac stays awake between tasks while plugged in. Unplug to stop.</output>
+</div>
+<script id="outcomes" type="application/json">["On power or battery, protect active tasks only. Stop at 20% on battery.","Protect tasks while plugged in. Unplugging ends protection.","Stay awake between tasks, even on battery. Protection stops at 20% on battery.","By default, your Mac stays awake between tasks while plugged in. Unplug to stop."]</script>
+</div>
+</section>
 <section class="wrap block scenes" id="before-after" aria-labelledby="scene-title">
 <div class="kicker">Before &amp; after</div>
 <h2 id="scene-title">Your AI keeps working. You can step away.</h2>
@@ -83,7 +101,7 @@
 </figure>
 <figure>
 <div class="comic" aria-hidden="true"></div>
-<figcaption><span>With LidBrew</span><h3>You can call it a night.</h3><p>Close the lid when prompted. Your agent keeps working. When it’s done, your Mac can sleep too.</p></figcaption>
+<figcaption><span>With LidBrew</span><h3>You can call it a night.</h3><p>Close the lid when prompted. Your agent keeps working. Want your Mac to sleep afterward? Turn off Stay online.</p></figcaption>
 </figure>
 </div>
 <div class="duo">
@@ -109,11 +127,11 @@
 </section>
 <section id="how" class="wrap block">
 <div class="kicker">How it works</div><h2>Who knows how long a task will take?</h2>
-<div class="story"><div id="flow"><div><h3>Start a task as usual.</h3><p>Leave LidBrew in your menu bar. Automatic mode is on by default. It keeps your Mac awake when it detects work from a connected agent.</p></div>
-<div><h3>Close the lid when it’s ready.</h3><p>For closed-lid use, authorize LidBrew and enable it in Settings. Check the task list, wait for “Safe to close the lid,” then lock your screen and close your MacBook.</p></div>
-<div><h3>Give it one quiet minute.</h3><p>When all tracked tasks end, a 60-second countdown starts. New work cancels it. Lid closed? LidBrew requests sleep. Lid open? It restores normal sleep settings and leaves you to work.</p></div></div>
+<div class="story"><div id="flow"><div><h3>Start a task. Or come back later.</h3><p>Automatic mode keeps your Mac awake on power, even between tasks. To use the battery too, turn off Power adapter only. Protection stops at 20% on battery.</p></div>
+<div><h3>Wait for the all-clear.</h3><p>For closed-lid use, set up one-time authorization and enable it in Settings. Check your tasks and wait for “Safe to close the lid.” Lock your screen, then close your MacBook.</p></div>
+<div><h3>Want your Mac to sleep afterward?</h3><p>Turn off Stay online. After 60 seconds without a tracked task, LidBrew restores normal sleep settings. If the lid is still closed and checks pass, it requests sleep. A new task cancels the countdown.</p></div></div>
 <div class="night"><div class="stars">✦　·　✧</div><span class="nighttime">18:31</span><strong>Mac asleep</strong><div class="chart"><i style="width:48%">Grok Bot</i><i style="width:54%">Gemini</i><i style="width:73%">Doubao</i><div class="dashed">+ 69 s</div><svg><use href="#moon"/></svg></div>
-<small>One plugged-in MacBook test. Sleep began 69 seconds after LidBrew confirmed the last task ended. Only Doubao was still running when the display turned off.</small><a class="testLink" href="tests/sleep/">Read the sleep test →</a></div></div>
+<small>Task-based protection · In one plugged-in test, sleep began 69 seconds after the last task ended. Only Doubao was active at display-off.</small><a class="testLink" href="tests/sleep/">Read the sleep test →</a></div></div>
 </section>
 <section id="features" class="wrap block"><div class="kicker">Features</div><h2>Stay awake on your terms.</h2><div class="grid" id="cards"><div><svg aria-hidden="true"><use href="#cup"/></svg><h3>Beyond AI tasks</h3><p>Run a build, export a video or finish a download. Choose Manual, turn off tracking and set a timer for 1, 4, 8 or 12 hours. Unlimited is available too.</p></div>
 <div><svg aria-hidden="true"><use href="#moon"/></svg><h3>A dark screen, a busy Mac</h3><p>Turn off the display without stopping protection. Need to leave? Sleep Now ends protection and asks macOS to sleep, even with work in progress.</p></div>
@@ -122,8 +140,10 @@
 <a class="tile" href="./tests/sleep/"><strong>Sleep test<span aria-hidden="true">↗</span></strong><span>See what cancels the 60-second countdown.</span></a>
 <a class="tile" href="./guides/claude-code/"><strong>Claude Code<span aria-hidden="true">↗</span></strong><span>Connect local hooks and check your first task.</span></a>
 <a class="tile" href="./compatibility/"><strong>Compatibility<span aria-hidden="true">↗</span></strong><span>Compare six clients, required permissions and limits.</span></a></div></section>
-<section id="faq" class="wrap block"><h2>FAQ</h2><div id="questions"><details id="menu-bar"><summary>Can I hide LidBrew from the Dock?</summary><p>Close the last window and choose Keep Running in Background, or select Keep in Menu Bar Only from More. Protection continues. Click the coffee cup and choose Open LidBrew to bring it back. Select Remember my choice to skip the prompt. Change it under Startup &amp; updates.</p></details>
-<details id="updates"><summary>How do I get updates?</summary><p>On 2.4.1 or later, click the menu bar coffee cup and choose Check for Updates. LidBrew waits until protection ends before relaunching. Enable automatic checks and downloads in Settings &amp; History → Startup &amp; updates. For earlier versions, install the latest DMG once.</p></details>
+<section id="faq" class="wrap block"><h2>FAQ</h2><div id="questions"><details id="remote"><summary>Can I wake my Mac from my phone?</summary><p>Stay online keeps your Mac awake so you can reconnect through a remote service you’ve already set up. It can’t wake a sleeping Mac or restore a lost network connection. Set up Codex remote access and test it before leaving.</p></details>
+<details id="after-tasks"><summary>Will my Mac sleep when the last task ends?</summary><p>Stay online is on by default in Automatic mode. Turn it off to restore sleep settings one minute after the last tracked task ends. LidBrew requests sleep only if the lid is closed and the final checks pass.</p></details>
+<details id="menu-bar"><summary>Can I hide LidBrew from the Dock?</summary><p>Close the last window and choose Keep Running in Background, or select Keep in Menu Bar Only from More. Protection continues. Click the coffee cup and choose Open LidBrew to bring it back. Select Remember my choice to skip the prompt. Change it under Startup &amp; updates.</p></details>
+<details id="updates"><summary>How do I get updates?</summary><p>On 2.4.1 or later, click the menu bar coffee cup and choose Check for Updates. If an update is waiting, finish your tasks, open the lid and choose Stop. Enable automatic checks and downloads in Settings &amp; History → Startup &amp; updates. For earlier versions, install the latest DMG once.</p></details>
 <details id="remove"><summary>How do I install or remove LidBrew?</summary><p>Drag LidBrew from the DMG to Applications. No Terminal or developer tools are needed. Choose Open at login in Settings if you want it to launch with your Mac. Uninstall LidBrew in Settings disconnects client integrations, removes LidBrew settings and history, and moves the app to Trash.</p></details>
 <details id="clients"><summary>Which AI clients can I use?</summary><p>Codex works directly with local sessions. Connect Claude Code or Antigravity in Settings, then restart the client. Gemini, Doubao and Grok Bot desktop tracking is experimental. Enable each in Apps. Each desktop client counts as one activity.</p></details>
 <details id="display"><summary>Do I need to keep a chat window open?</summary><p>LidBrew tracks local events and caches, even when the display is off. Keep the app and your AI clients running. Client updates, missing logs and delayed cache writes can affect detection. Verify your tasks before closing the lid.</p></details>
@@ -136,7 +156,7 @@
 <h2>Let your Mac take the night shift.</h2>
 <p>One DMG for Apple silicon and Intel Macs running macOS 14 or later. Open the disk image, drag LidBrew to Applications, then launch it from there.</p>
 <p>Preview build · Locally signed, not notarized by Apple. macOS may block it. Only open software you trust.</p>
-<a class="dark get" href="./LidBrew-2.4.5-universal.dmg" download><svg class="apple"><use href="#apple"/></svg><span>Download DMG · v2.4.5</span></a>
+<a class="dark get" href="./LidBrew-2.5.0-universal.dmg" download><svg class="apple"><use href="#apple"/></svg><span>Download DMG · v2.5.0</span></a>
 <div class="refs"><a href="./SHA256.txt">SHA-256</a><a href="https://github.com/montaneh/lidbrew#build-from-source">Build from source</a><a href="https://github.com/montaneh/lidbrew/blob/main/ASSETS.md">Code &amp; artwork rights</a></div>
 </section>
 </main>
@@ -146,6 +166,6 @@
 <a href="https://github.com/montaneh/lidbrew/blob/main/RELEASES.md">Release notes</a><a href="./#permissions">Permissions</a><a href="./#remove">Uninstall</a></div>
 <span>© 2026 Montane</span><a href="#top">Back to top ↑</a></footer>
 <dialog aria-labelledby="installer"><button id="close" aria-label="Close">×</button><img src="./mark.png" width="76" alt=""><h3 id="installer">Download for Mac</h3><p>One DMG for Apple silicon and Intel Macs running macOS 14 or later. Open the disk image, drag LidBrew to Applications, then launch it from there.</p><p class="warning">Preview build · Locally signed, not notarized by Apple. macOS may block it. Only open software you trust.</p>
-<a class="dark" href="./LidBrew-2.4.5-universal.dmg" download><svg><use href="#arrow"/></svg><span>Download DMG · v2.4.5</span></a><a class="hash" href="./SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></dialog>
+<a class="dark" href="./LidBrew-2.5.0-universal.dmg" download><svg><use href="#arrow"/></svg><span>Download DMG · v2.5.0</span></a><a class="hash" href="./SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></dialog>
 
 </body></html>
