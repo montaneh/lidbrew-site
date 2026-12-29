@@ -145,8 +145,10 @@ h1{font-size:12vw;margin:18px 0}.mock{padding:17px 15px}.status{padding:22px 0 2
 .scenes figure+figure figcaption>span{background:#216b57;color:white}
 .scenes .comic{aspect-ratio:1.515;mix-blend-mode:multiply;background:url(before-after.webp?v=4) 0 0/200.6% auto no-repeat}
 .duo figure+figure .comic{background-position:100% 0}
-.duo+.duo .comic{background-position:0 100%}
-.duo+.duo figure+figure .comic{background-position:100% 100%}
+#overnight .comic{aspect-ratio:1.5;background-image:url(overnight.webp)}
+#overnight p{text-wrap:pretty}
+.duo.privacy .comic{background-position:0 100%}
+.duo.privacy figure+figure .comic{background-position:100% 100%}
 .scenes figcaption{padding:16px 6% 26px}
 .scenes h3{font-size:clamp(20px,1.8vw,26px);line-height:1.35}
 .scenes p{margin:0;color:inherit}
