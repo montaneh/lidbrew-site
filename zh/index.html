@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LidBrew｜MacBook 合盖运行 Codex 和 Claude Code，任务结束后自动睡眠</title>
+<meta name="description" content="LidBrew 是开源 macOS 菜单栏工具。合盖运行需授权。最后一项跟踪任务结束 60 秒后，仍合盖则请求睡眠，开盖只恢复原有设置。支持 Apple 芯片和 Intel。">
+<link rel="canonical" href="https://montaneh.github.io/lidbrew-site/zh/">
+<link rel="alternate" hreflang="en" href="https://montaneh.github.io/lidbrew-site/">
+<link rel="alternate" hreflang="zh-Hans" href="https://montaneh.github.io/lidbrew-site/zh/">
+<link rel="alternate" hreflang="x-default" href="https://montaneh.github.io/lidbrew-site/">
+<meta property="og:site_name" content="LidBrew"><meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN"><meta property="og:url" content="https://montaneh.github.io/lidbrew-site/zh/">
+<meta property="og:title" content="LidBrew｜MacBook 合盖运行 Codex 和 Claude Code，任务结束后自动睡眠"><meta property="og:description" content="LidBrew 是开源 macOS 菜单栏工具。合盖运行需授权。最后一项跟踪任务结束 60 秒后，仍合盖则请求睡眠，开盖只恢复原有设置。支持 Apple 芯片和 Intel。">
+<meta property="og:image" content="https://montaneh.github.io/lidbrew-site/share-zh.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LidBrew 让 Mac 合盖后继续运行已跟踪的 AI 任务。">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://montaneh.github.io/lidbrew-site/share-zh.png">
+<meta name="twitter:title" content="LidBrew｜MacBook 合盖运行 Codex 和 Claude Code，任务结束后自动睡眠"><meta name="twitter:description" content="LidBrew 是开源 macOS 菜单栏工具。合盖运行需授权。最后一项跟踪任务结束 60 秒后，仍合盖则请求睡眠，开盖只恢复原有设置。支持 Apple 芯片和 Intel。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/zh/#page","url":"https://montaneh.github.io/lidbrew-site/zh/","name":"LidBrew｜MacBook 合盖运行 Codex 和 Claude Code，任务结束后自动睡眠","description":"LidBrew 是开源 macOS 菜单栏工具。合盖运行需授权。最后一项跟踪任务结束 60 秒后，仍合盖则请求睡眠，开盖只恢复原有设置。支持 Apple 芯片和 Intel。","inLanguage":"zh-CN","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"}},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"LidBrew 是开源 macOS 菜单栏工具。合盖运行需授权。最后一项跟踪任务结束 60 秒后，仍合盖则请求睡眠，开盖只恢复原有设置。支持 Apple 芯片和 Intel。","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.4.4","downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.4.4-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
+<script>
+(() => {
+  const params = new URLSearchParams(location.search);
+  const lang = params.get('lang')?.toLowerCase().split('-')[0];
+  if (lang !== 'zh' && lang !== 'en') return;
+  params.delete('lang');
+  const url = new URL(lang === 'zh' ? '../zh/' : '../', location.href);
+  url.search = params;
+  url.hash = location.hash;
+  location.replace(url.href);
+})();
+</script>
+<link rel="icon" href="../mark.png">
+<link rel="preload" href="../dawn-small.webp" as="image" media="(max-width:830px)">
+<link rel="preload" href="../dawn.webp" as="image" media="(min-width:831px)">
+<link rel="stylesheet" href="../site.css?v=10">
+<noscript><style>#play,.demoControls{display:none}</style></noscript>
+<script defer src="../site.js?v=10"></script></head>
+<body><svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.1.4c.1 1.6-.6 3.1-1.5 4.1-1 1.1-2.5 1.9-4 1.8-.2-1.6.6-3.1 1.5-4.1C14 1.2 15.7.4 17.1.4ZM21.8 17.4c-.5 1.3-1 2.4-1.9 3.6-1.1 1.5-2.1 2.9-3.9 2.9-1.4 0-2-1-4.1-1s-2.8 1-4.1 1c-1.7 0-3-1.8-4-3.3C1 16.5.5 11.3 3 8.5c1.3-1.5 3-2.1 4.5-2.1 1.8 0 3.1 1.1 4.4 1.1 1.1 0 3-1.2 5-1.2 1.7 0 3.5.8 4.6 2.3-4 2.2-3.4 7.4.3 8.8Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v14m-6-6 6 6 6-6M4 17v4h16v-4"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M3 9h14v5a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 6V3m4 3V3m4 3V3"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9.3 9.3 0 0 1 11 3a9.2 9.2 0 1 0 10 10Z"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+<symbol id="laptop" viewBox="0 0 24 24"><path d="M4 17V6q0-2 2-2h12q2 0 2 2v11m-19 1h22l-2 2H3z"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6Zm-4 10 3 3 5-6"/></symbol>
+</svg>
+<main>
+<div class="scene" id="top">
+<header class="wrap"><a class="brand" href="./"><img src="../mark.png" alt="">LidBrew</a>
+<nav><a href="./#how">工作原理</a><a href="./#guides">指南</a><a href="./#faq">常见问题</a></nav>
+<div class="actions"><a id="lang" lang="en" href="../"><svg><use href="#globe"/></svg><span>EN</span></a><a class="dark small get" href="./#install"><span>下载</span><svg><use href="#arrow"/></svg></a></div></header>
+<div class="wrap hero">
+<article>
+<div class="eyebrow"><svg><use href="#cup"/></svg><span>Mac 菜单栏工具</span></div>
+<h1>你的 AI 需要咖啡，<br><em>而你需要睡眠。</em></h1>
+<p class="sub">合上 MacBook，让 Codex 或 Claude Code 继续工作。最后一项跟踪任务结束一分钟后，仍合盖就请求睡眠，开盖只恢复原有设置。</p>
+<div class="buttons"><a class="dark get" href="#install"><svg class="apple"><use href="#apple"/></svg><span>下载 Mac 版</span></a>
+<button id="play"><span class="playicon">▶</span><span>观看演示</span></button></div>
+<small>macOS 14+   ·   Apple 芯片和 Intel   ·   v2.4.4</small><a class="source" href="https://github.com/montaneh/lidbrew">查看 GitHub 源码</a>
+</article>
+<div id="preview" role="group" aria-label="交互演示，任务为示例">
+<div class="mock">
+<div class="bar"><div class="lights"><i></i><i></i><i></i></div><strong>LidBrew</strong><span class="heat">46° <svg><use href="#cup"/></svg></span></div>
+<div class="status"><div><div class="dotline"><i></i><span id="mode">自动守护中</span></div><h3 id="state" aria-live="polite">可以合盖了</h3><div id="detail">已接电 · 不限时</div></div>
+<div class="ring"><img src="../mark.png" alt=""></div></div>
+<div class="tasks"><div class="cap"><span id="taskCount">运行中 · 3</span><span id="elapsed">00:24:16</span></div>
+<div class="row"><b class="codex">›_</b>Codex<span>生成中</span></div>
+<div class="row"><b class="claude">✳</b>Claude Code<span>生成中</span></div>
+<div class="row"><b class="gemini"></b>Gemini<span>生成中</span></div></div>
+<div class="footstatus"><svg><use href="#moon"/></svg><span id="policy">全部任务结束后自动睡眠</span></div>
+</div>
+<div class="demoControls"><button class="back" aria-label="上一步">‹</button><div id="steps"><button aria-pressed="true" aria-label="可以合盖了" title="可以合盖了"></button><button aria-pressed="false" aria-label="任务仍在继续" title="任务仍在继续"></button><button aria-pressed="false" aria-label="60 秒后睡眠" title="60 秒后睡眠"></button><button aria-pressed="false" aria-label="Mac 已睡眠" title="Mac 已睡眠"></button></div><button class="forward" aria-label="下一步">›</button></div>
+</div>
+</div></div>
+<script id="states" type="application/json">[["自动守护中","可以合盖了","已接电 · 不限时","全部任务结束后自动睡眠","00:24:16"],["已合盖","任务仍在继续","正在等待 Gemini","Mac 正保持唤醒","00:25:43"],["任务已结束","60 秒后睡眠","3 个任务全部结束","检测到新任务将取消睡眠","00:26:11"],["已合盖","Mac 已睡眠","已恢复系统睡眠设置","演示结束 · 60 秒后","00:27:11"]]</script>
+<div class="wrap clients"><a href="guides/codex/"><b>Codex</b><span>直接识别 ↗</span></a><a href="compatibility/"><b>Claude Code · Antigravity</b><span>连接后重启 ↗</span></a><a href="compatibility/"><b>Gemini · 豆包 · Grok Bot</b><span>实验性支持 ↗</span></a></div>
+<section class="wrap block scenes" id="before-after" aria-labelledby="scene-title">
+<div class="kicker">使用前后</div>
+<h2 id="scene-title">AI 还在忙，你可以先走开。</h2>
+<div class="duo" id="overnight">
+<figure>
+<div class="comic" aria-hidden="true"></div>
+<figcaption><span>没有 LidBrew</span><h3>AI 没下班，我也不敢睡。</h3><p>「都凌晨一点了。现在合盖，任务会不会又断了？」</p></figcaption>
+</figure>
+<figure>
+<div class="comic" aria-hidden="true"></div>
+<figcaption><span>有了 LidBrew</span><h3>今晚，你先睡。</h3><p>看到「可以合盖了」，就安心睡。AI 忙完，Mac 也能睡。</p></figcaption>
+</figure>
+</div>
+<div class="duo">
+<figure>
+<div class="comic" aria-hidden="true"></div>
+<figcaption><span>没有 LidBrew</span><h3>端着Mac，走到哪儿都不敢合</h3><p>「AI 还在写代码。就走这几步，我也不敢合盖。」</p></figcaption>
+</figure>
+<figure>
+<div class="comic" aria-hidden="true"></div>
+<figcaption><span>有了 LidBrew</span><h3>咔哒一声，轻松合盖走人。</h3><p class="lid-note"><span>「电脑合上了，AI 还在写。」</span> <small>运行时保持通风。装包前请结束守护，确认 Mac 已睡眠。</small></p></figcaption>
+</figure>
+</div>
+<div class="duo privacy">
+<figure>
+<div class="comic" aria-hidden="true"></div>
+<figcaption><span>没有 LidBrew</span><h3>排队点个单，电脑屏幕隐私裸奔。</h3><p>「怕任务中断，不敢锁屏。这下代码和聊天记录，谁都看得见。」</p></figcaption>
+</figure>
+<figure>
+<div class="comic" aria-hidden="true"></div>
+<figcaption><span>有了 LidBrew</span><h3>锁屏，AI照样工作。</h3><p class="lid-note"><span>「屏幕休息，AI 不休息。」</span> <small>离座前按 ⌃⌘Q 锁屏。「立即熄屏」只关闭显示器。</small></p></figcaption>
+</figure>
+</div>
+</section>
+<section id="how" class="wrap block">
+<div class="kicker">工作原理</div><h2>这次任务要跑多久？不用猜。</h2>
+<div class="story"><div id="flow"><div><h3>像平时一样发起任务</h3><p>让 LidBrew 留在菜单栏。自动守护默认开启，检测到已连接的 AI 开始工作，就会让 Mac 保持唤醒。</p></div>
+<div><h3>看到「可以合盖了」，再合盖</h3><p>首次合盖使用时，在设置中完成一次授权并开启「自动守护时允许合盖」。核对任务列表，等提示出现后锁屏、合盖。</p></div>
+<div><h3>留一分钟，等下一项任务</h3><p>全部任务结束后，LidBrew 等待 60 秒。有新任务就取消倒计时。合盖时请求睡眠，开盖时只恢复原来的睡眠设置，继续用电脑也不受打扰。</p></div></div>
+<div class="night"><div class="stars">✦　·　✧</div><span class="nighttime">18:31</span><strong>Mac 已睡眠</strong><div class="chart"><i style="width:48%">Grok Bot</i><i style="width:54%">Gemini</i><i style="width:73%">豆包</i><div class="dashed">+ 69 s</div><svg><use href="#moon"/></svg></div>
+<small>一次接电合盖实测。LidBrew 确认最后一项任务结束后 69 秒，Mac 进入睡眠。系统记录熄屏时，仅豆包仍在运行。</small><a class="testLink" href="tests/sleep/">查看睡眠测试 →</a></div></div>
+</section>
+<section id="features" class="wrap block"><div class="kicker">功能</div><h2>什么时候醒，什么时候睡，由你决定。</h2><div class="grid" id="cards"><div><svg aria-hidden="true"><use href="#cup"/></svg><h3>下载、渲染，也能守护</h3><p>切换到手动守护，关闭任务跟踪，就能为编译、视频导出或大文件下载设置 1、4、8、12 小时的时限，也可以选择不限时。</p></div>
+<div><svg aria-hidden="true"><use href="#moon"/></svg><h3>只关屏幕，任务照跑</h3><p>在菜单栏选择「立即熄屏」，保留当前守护。临时要出门？选择「立即睡眠」会结束守护并请求睡眠，本地任务可能暂停。</p></div>
+<div><svg aria-hidden="true"><use href="#shield"/></svg><h3>照看电量与温度</h3><p>默认仅接电运行。允许使用电池时，电量降至 20% 会停止守护。在可读取温度的 Mac 上，默认温度上限为 85°C。</p></div></div></section>
+<section id="guides" class="wrap block"><div class="kicker">指南</div><h2>从你用的 AI 开始。</h2><div class="tiles"><a class="tile" href="./guides/codex/"><strong>Codex<span aria-hidden="true">↗</span></strong><span>直接识别本地会话，合盖前先核对任务。</span></a>
+<a class="tile" href="./tests/sleep/"><strong>睡眠测试<span aria-hidden="true">↗</span></strong><span>拆解 60 秒倒计时，看看第 59 秒来了新任务会怎样。</span></a>
+<a class="tile" href="./guides/claude-code/"><strong>Claude Code<span aria-hidden="true">↗</span></strong><span>连接本地事件，重启客户端，验证第一项任务。</span></a>
+<a class="tile" href="./compatibility/"><strong>兼容性<span aria-hidden="true">↗</span></strong><span>对照六款客户端的识别方式与限制。</span></a></div></section>
+<section id="faq" class="wrap block"><h2>常见问题</h2><div id="questions"><details id="menu-bar"><summary>能只保留菜单栏图标吗？</summary><p>关闭最后一个窗口时选择「在后台继续守护」，或在「更多」里选择「仅在菜单栏运行」，守护会继续。点击菜单栏咖啡杯，选择「打开控制窗口」即可恢复。勾选「记住我的选择」可跳过提示，之后可在「启动与更新」中修改。</p></details>
+<details id="updates"><summary>如何更新？</summary><p>在「设置与任务历史 → 启动与更新」开启自动检查和自动下载，也可以点「检查更新」。守护期间会推迟重启。</p></details>
+<details id="remove"><summary>怎么安装和卸载？</summary><p>打开 DMG，把 LidBrew 拖入「应用程序」，无需终端或开发工具。需要随 Mac 启动时，可在设置开启「登录时启动」。选择「卸载 LidBrew」会断开客户端、清理设置和历史，并把应用移至废纸篓。</p></details>
+<details id="clients"><summary>支持哪些 AI 客户端？</summary><p>Codex 本地任务可直接识别。Claude Code 和 Antigravity 需在设置中连接后重启客户端。Gemini、豆包、Grok Bot 桌面版为实验性支持，需在「客户端」分别开启，每个应用最多计为一项。</p></details>
+<details id="display"><summary>熄屏之后还能跟踪吗？</summary><p>LidBrew 读取本地事件和缓存，不依赖聊天窗口一直可见。请保持应用和客户端运行。版本更新、日志缺失或缓存写入延迟可能影响检测，合盖前请确认任务已识别。</p></details>
+<details id="history"><summary>怎么知道任务结束了？</summary><p>开启「任务结束通知」即可接收提醒。在「设置与任务历史」查看开始时间、耗时和结束状态。具体执行结果请在 AI 客户端中确认。</p></details>
+<details id="privacy"><summary>我的对话内容会被保存吗？</summary><p>任务跟踪在 Mac 本地进行。部分日志和缓存可能包含对话正文，LidBrew 只用状态、标识和时间匹配任务，不保存或上传正文。任务历史保留最近 100 条记录。</p></details>
+<details id="limits"><summary>如果 AI 卡住了怎么办？</summary><p>开启任务跟踪时，不限时模式下连续 30 分钟未检测到进展，守护将停止。需要明确的截止时间时可以选择定时模式，任务提前完成时也能提前结束守护。</p></details>
+<details id="safety"><summary>可以直接把电脑放进背包吗？</summary><p>请勿将运行中的 MacBook 放进包里。使用时让电脑放在坚硬、通风的表面。LidBrew 无法识别背包，装包前请结束守护并确认系统睡眠设置已恢复。</p></details>
+<details id="permissions"><summary>为什么合盖需要管理员权限？</summary><p>合盖后保持唤醒需要临时更改系统睡眠设置。手动守护可单次授权，自动合盖需在设置中完成一次授权。仅开盖守护无需管理员权限。</p></details></div></section>
+<section class="end" id="install">
+<h2>今晚，让 Mac 值夜班。</h2>
+<p>适用于 macOS 14 及以上的 Apple 芯片和 Intel Mac。打开 DMG，将 LidBrew 拖到右侧的「应用程序」，再从「应用程序」启动。</p>
+<p>预览版采用本地签名，尚未经 Apple 公证，macOS 可能阻止打开。请仅运行你信任的软件。</p>
+<a class="dark get" href="../LidBrew-2.4.4-universal.dmg" download><svg class="apple"><use href="#apple"/></svg><span>下载 DMG · v2.4.4</span></a>
+<div class="refs"><a href="../SHA256.txt">SHA-256</a><a href="https://github.com/montaneh/lidbrew/blob/main/README.zh-CN.md#从源码构建">从源码构建</a><a href="https://github.com/montaneh/lidbrew/blob/main/ASSETS.md">代码与素材授权</a></div>
+</section>
+</main>
+
+<footer class="wrap"><a class="brand" href="./"><img src="../mark.png" alt="">LidBrew</a>
+<div class="refs"><a href="https://github.com/montaneh/lidbrew">GitHub</a><a href="https://github.com/montaneh/lidbrew/issues">问题反馈</a>
+<a href="https://github.com/montaneh/lidbrew/blob/main/RELEASES.md">版本说明</a><a href="./#permissions">权限</a><a href="./#remove">卸载</a></div>
+<span>© 2026 Montane</span><a href="#top">回到顶部 ↑</a></footer>
+<dialog aria-labelledby="installer"><button id="close" aria-label="关闭">×</button><img src="../mark.png" width="76" alt=""><h3 id="installer">下载 Mac 版</h3><p>适用于 macOS 14 及以上的 Apple 芯片和 Intel Mac。打开 DMG，将 LidBrew 拖到右侧的「应用程序」，再从「应用程序」启动。</p><p class="warning">预览版采用本地签名，尚未经 Apple 公证，macOS 可能阻止打开。请仅运行你信任的软件。</p>
+<a class="dark" href="../LidBrew-2.4.4-universal.dmg" download><svg><use href="#arrow"/></svg><span>下载 DMG · v2.4.4</span></a><a class="hash" href="../SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></dialog>
+
+</body></html>
