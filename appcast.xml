@@ -5,20 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>LidBrew</title>
         <sparkle:bundleIdentifier>com.montaneh.LidKeeper</sparkle:bundleIdentifier>
         <item>
-            <title>2.5.0</title>
-            <pubDate>Tue, 29 Dec 2026 15:07:41 +0800</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
+            <title>2.5.1</title>
+            <pubDate>Tue, 29 Dec 2026 18:39:35 +0800</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><strong>Stay online between tasks.</strong> In Automatic mode, your Mac now stays awake by default while plugged in, even after your last task ends. You can lock the screen or turn off the display and connect later from your phone if remote access is already set up.</p>
-<p>Prefer sleep after work? Turn off <strong>Stay online</strong>. For standby on battery, turn off <strong>Power adapter only</strong> for this launch. Protection stops at 20% on battery or if your Mac gets too hot.</p>
-<p lang="zh-Hans"><strong>新增「随时在线」，默认开启。</strong>自动守护下，充电时任务结束后 Mac 仍会保持清醒。可以锁屏或熄屏，方便稍后用手机连回已设置远程访问的 Codex。</p>
-<p lang="zh-Hans">希望任务完成后 Mac 自动睡眠？关闭「随时在线」即可。想用电池待命，关闭「仅充电时运行」，本次启动有效。使用电池时电量降至 20% 或 Mac 过热，守护会停止。</p>
+            <description><![CDATA[<p><strong>Switch closed-lid protection while you work.</strong> The switch stays in the main window in Automatic and Manual modes. Your tasks and timer keep running.</p>
+<p>One-time approval now turns protection on by default. LidBrew remembers if you turn it off in Automatic mode. Wait for <strong>Safe to close the lid</strong>. Keep your Mac ventilated and let it sleep before packing it.</p>
+<p lang="zh-Hans"><strong>运行中也能切换「合盖后继续运行」。</strong>自动和手动守护时，开关都在主界面。切换不重置任务跟踪和计时。</p>
+<p lang="zh-Hans">完成一次授权后默认开启，自动守护会记住你之后的选择。请等到「可以合盖了」再合盖。运行时保持通风，装包前确认 Mac 已睡眠。</p>
 ]]></description>
-            <enclosure url="https://montaneh.github.io/lidbrew-site/LidBrew-2.5.0-universal.dmg" length="6883840" type="application/octet-stream" sparkle:edSignature="WvWQQRH1CTW7Lkd1na9W0RMS/SeoMsdfu5nml8k49hKnVMpWBM4ZfNYtIOQQ68veTILJrYfSHYSoVUMCM+WpDw=="></enclosure>
+            <enclosure url="https://montaneh.github.io/lidbrew-site/LidBrew-2.5.1-universal.dmg" length="6907392" type="application/octet-stream" sparkle:edSignature="CCxCtUHq2VENZ4WIIBp1bvSJeNbrVna+JYNZlHlGtmfuCoKS6MxKjvVK9hPov+jwf3ZdnPcqTQn61gXXSR7/CQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 2XrAhr845SG0trkEWgf/g9EWFeGHn3zKhpHhdJ1RBMC7Jcs7wLbYqWL1ERPPLkM5nc7J3/XfYKykostKhxSBDg==
-length: 2132
+edSignature: L7DJlKTGJ2p3GvxAUTMMxAyQ7/ghRvZ1/ZlgHXoryLNe121ELSpj9lF+Hz1vPK3S7n3M4zn+hliC/o6Xtp6JCQ==
+length: 1942
 -->

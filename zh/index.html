@@ -14,7 +14,7 @@
 <meta property="og:image:alt" content="LidBrew 让 Mac 合盖后继续运行已跟踪的 AI 任务。">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://montaneh.github.io/lidbrew-site/share-zh.png">
 <meta name="twitter:title" content="LidBrew｜MacBook 合盖运行 Codex 和 Claude Code，随时在线或完工后睡眠"><meta name="twitter:description" content="LidBrew 是开源 Mac 菜单栏工具。授权后可合盖运行 Codex 和 Claude Code。默认充电时随时在线，方便从手机连接。也可选择任务结束后睡眠。支持 Apple 芯片和 Intel。">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/zh/#page","url":"https://montaneh.github.io/lidbrew-site/zh/","name":"LidBrew｜MacBook 合盖运行 Codex 和 Claude Code，随时在线或完工后睡眠","description":"LidBrew 是开源 Mac 菜单栏工具。授权后可合盖运行 Codex 和 Claude Code。默认充电时随时在线，方便从手机连接。也可选择任务结束后睡眠。支持 Apple 芯片和 Intel。","inLanguage":"zh-CN","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"}},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"LidBrew 是开源 Mac 菜单栏工具。授权后可合盖运行 Codex 和 Claude Code。默认充电时随时在线，方便从手机连接。也可选择任务结束后睡眠。支持 Apple 芯片和 Intel。","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.5.0","downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.5.0-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"},"author":{"@type":"Person","name":"Montane","url":"https://montaneh.github.io/"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/zh/#page","url":"https://montaneh.github.io/lidbrew-site/zh/","name":"LidBrew｜MacBook 合盖运行 Codex 和 Claude Code，随时在线或完工后睡眠","description":"LidBrew 是开源 Mac 菜单栏工具。授权后可合盖运行 Codex 和 Claude Code。默认充电时随时在线，方便从手机连接。也可选择任务结束后睡眠。支持 Apple 芯片和 Intel。","inLanguage":"zh-CN","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"}},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"LidBrew 是开源 Mac 菜单栏工具。授权后可合盖运行 Codex 和 Claude Code。默认充电时随时在线，方便从手机连接。也可选择任务结束后睡眠。支持 Apple 芯片和 Intel。","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.5.1","downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.5.1-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"},"author":{"@type":"Person","name":"Montane","url":"https://montaneh.github.io/"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
 <script>
 (() => {
   const params = new URLSearchParams(location.search);
@@ -56,7 +56,7 @@
 <p class="sub">合上 MacBook，让 Codex 或 Claude Code 继续工作。充电时默认随时在线，方便手机连回来。也可以让 Mac 忙完就睡。</p>
 <div class="buttons"><a class="dark get" href="#install"><svg class="apple"><use href="#apple"/></svg><span>下载 Mac 版</span></a>
 <button id="play"><span class="playicon">▶</span><span>观看演示</span></button></div>
-<small>macOS 14+   ·   Apple 芯片和 Intel   ·   v2.5.0</small><a class="source" href="https://github.com/montaneh/lidbrew">查看 GitHub 源码</a>
+<small>macOS 14+   ·   Apple 芯片和 Intel   ·   v2.5.1</small><a class="source" href="https://github.com/montaneh/lidbrew">查看 GitHub 源码</a>
 </article>
 <div id="preview" role="group" aria-label="交互演示，任务为示例">
 <div class="mock">
@@ -128,7 +128,7 @@
 <section id="how" class="wrap block">
 <div class="kicker">工作原理</div><h2>这次任务要跑多久？不用猜。</h2>
 <div class="story"><div id="flow"><div><h3>现在发任务，或稍后再发</h3><p>自动守护默认开启。充电时，没有任务也能待命。想用电池待命，关闭「仅充电时运行」即可。电量降至 20% 时停止守护。</p></div>
-<div><h3>看到「可以合盖了」，再合盖</h3><p>第一次使用时，在设置中完成一次授权，开启「自动守护时允许合盖」。核对任务，等提示出现后锁屏、合盖。</p></div>
+<div><h3>看到「可以合盖了」，再合盖</h3><p>在主界面打开「合盖后继续运行」，按提示完成一次授权。任务运行中也能切换。核对任务，等提示出现后再锁屏、合盖。</p></div>
 <div><h3>想让 Mac 忙完就睡？</h3><p>关闭「随时在线」。最后一项任务结束 60 秒后，开盖只恢复原有设置，合盖且复查通过则请求睡眠。期间有新任务，倒计时就会取消。</p></div></div>
 <div class="night"><div class="stars">✦　·　✧</div><span class="nighttime">18:31</span><strong>Mac 已睡眠</strong><div class="chart"><i style="width:48%">Grok Bot</i><i style="width:54%">Gemini</i><i style="width:73%">豆包</i><div class="dashed">+ 69 s</div><svg><use href="#moon"/></svg></div>
 <small>任务守护实测 · 这次测试中，Mac 在充电。熄屏时仅豆包仍在运行，最后一项任务结束 69 秒后，Mac 进入睡眠。</small><a class="testLink" href="tests/sleep/">查看睡眠测试 →</a></div></div>
@@ -151,13 +151,13 @@
 <details id="privacy"><summary>LidBrew 会记录哪些信息？</summary><p>任务跟踪在 Mac 本地进行。LidBrew 从日志和缓存中匹配任务状态、标识和时间，不保存或上传对话正文。任务历史保留最近 100 条。下载统计仅按日期、版本、来源和语言汇总，不存储访客标识。</p></details>
 <details id="limits"><summary>如果 AI 卡住了怎么办？</summary><p>开启任务跟踪时，不限时模式下连续 30 分钟未检测到进展，守护将停止。需要明确的截止时间时可以选择定时模式，任务提前完成时也能提前结束守护。</p></details>
 <details id="safety"><summary>可以直接把电脑放进背包吗？</summary><p>请勿将运行中的 MacBook 放进包里。使用时让电脑放在坚硬、通风的表面。LidBrew 无法识别背包，装包前请结束守护并确认系统睡眠设置已恢复。</p></details>
-<details id="permissions"><summary>为什么合盖需要管理员权限？</summary><p>合盖后保持唤醒需要临时更改系统睡眠设置。手动守护可单次授权，自动合盖需在设置中完成一次授权。仅开盖守护无需管理员权限。</p></details></div></section>
+<details id="permissions"><summary>为什么合盖需要管理员权限？</summary><p>合盖运行需要临时更改系统睡眠设置。完成一次授权后，合盖守护默认开启。运行中也能在主界面直接切换，切换时请保持开盖。手动守护也可逐次授权。仅开盖运行无需管理员权限。</p></details></div></section>
 <section class="end" id="install">
 <h2>今晚，让 Mac 值夜班。</h2>
 <p>适用于 macOS 14 及以上的 Apple 芯片和 Intel Mac。打开 DMG，将 LidBrew 拖到右侧的「应用程序」，再从「应用程序」启动。</p>
 <p>预览版采用本地签名，尚未经 Apple 公证，macOS 可能阻止打开。请仅运行你信任的软件。</p>
-<a class="dark get" href="https://lidbrew-downloads.sedanhmt.workers.dev/site/zh/LidBrew-2.5.0-universal.dmg" download referrerpolicy="no-referrer"><svg class="apple"><use href="#apple"/></svg><span>下载 DMG · v2.5.0</span></a>
-<div class="refs"><a href="../LidBrew-2.5.0-universal.dmg" download>备用下载</a><a href="../SHA256.txt">SHA-256</a><a href="https://github.com/montaneh/lidbrew/blob/main/README.zh-CN.md#从源码构建">从源码构建</a><a href="https://github.com/montaneh/lidbrew/blob/main/ASSETS.md">代码与素材授权</a></div>
+<a class="dark get" href="https://lidbrew-downloads.sedanhmt.workers.dev/site/zh/LidBrew-2.5.1-universal.dmg" download referrerpolicy="no-referrer"><svg class="apple"><use href="#apple"/></svg><span>下载 DMG · v2.5.1</span></a>
+<div class="refs"><a href="../LidBrew-2.5.1-universal.dmg" download>备用下载</a><a href="../SHA256.txt">SHA-256</a><a href="https://github.com/montaneh/lidbrew/blob/main/README.zh-CN.md#从源码构建">从源码构建</a><a href="https://github.com/montaneh/lidbrew/blob/main/ASSETS.md">代码与素材授权</a></div>
 </section>
 </main>
 
@@ -166,7 +166,7 @@
 <a href="https://github.com/montaneh/lidbrew/blob/main/RELEASES.md">版本说明</a><a href="./#permissions">权限</a><a href="./#remove">卸载</a></div>
 <a class="author" href="https://montaneh.github.io/?lang=zh#connect" target="_blank" rel="noopener noreferrer">联系作者 Montane <span aria-hidden="true">↗</span></a><a href="#top">回到顶部 ↑</a></footer>
 <dialog aria-labelledby="installer"><button id="close" aria-label="关闭">×</button><img src="../mark.png" width="76" alt=""><h3 id="installer">下载 Mac 版</h3><p>适用于 macOS 14 及以上的 Apple 芯片和 Intel Mac。打开 DMG，将 LidBrew 拖到右侧的「应用程序」，再从「应用程序」启动。</p><p class="warning">预览版采用本地签名，尚未经 Apple 公证，macOS 可能阻止打开。请仅运行你信任的软件。</p>
-<a class="dark" href="https://lidbrew-downloads.sedanhmt.workers.dev/site/zh/LidBrew-2.5.0-universal.dmg" download referrerpolicy="no-referrer"><svg><use href="#arrow"/></svg><span>下载 DMG · v2.5.0</span></a>
-<div class="refs hash"><a href="../LidBrew-2.5.0-universal.dmg" download>备用下载</a><a href="../SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></div></dialog>
+<a class="dark" href="https://lidbrew-downloads.sedanhmt.workers.dev/site/zh/LidBrew-2.5.1-universal.dmg" download referrerpolicy="no-referrer"><svg><use href="#arrow"/></svg><span>下载 DMG · v2.5.1</span></a>
+<div class="refs hash"><a href="../LidBrew-2.5.1-universal.dmg" download>备用下载</a><a href="../SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></div></dialog>
 
 </body></html>
