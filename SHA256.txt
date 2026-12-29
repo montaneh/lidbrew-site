@@ -1,1 +1,1 @@
-4e8ed224bda678242c50441ad6133eae962b0dce1ef9dc48c6b1783953a1f257  LidBrew-2.4.4-universal.dmg
+ab30e537ed18604646c59b5acf75a12e8c1e2afc0d57e6c2110d5c9590f9d574  LidBrew-2.4.5-universal.dmg

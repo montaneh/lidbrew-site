@@ -5,15 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>LidBrew</title>
         <sparkle:bundleIdentifier>com.montaneh.LidKeeper</sparkle:bundleIdentifier>
         <item>
-            <title>2.4.4</title>
-            <pubDate>Mon, 28 Dec 2026 19:29:32 +0800</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>2.4.4</sparkle:shortVersionString>
+            <title>2.4.5</title>
+            <pubDate>Tue, 29 Dec 2026 09:29:56 +0800</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>2.4.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://montaneh.github.io/lidbrew-site/LidBrew-2.4.4-universal.dmg" length="6840320" type="application/octet-stream" sparkle:edSignature="FP7qYwUfnDrCrvmte9WZIoLv05FBM3PsZxKvaTSH0vHN/qW+8kU9RbyjIeWagY7/51pobTDOAd7icJVRthQIBg=="></enclosure>
+            <description><![CDATA[<p><strong>Know when to close your MacBook.</strong> The main window and menu bar now tell you when it’s safe to close the lid, when to keep it open, and when there are no tasks left. If LidBrew can’t confirm protection, it explains what to check.</p>
+<p lang="zh-Hans"><strong>现在能不能合盖，一眼就知道。</strong>主窗口和菜单栏会显示「可以合盖了」「请暂时不要合盖」或「暂无任务，可以合盖休息」。如果无法确认守护已生效，LidBrew 会告诉你该检查什么。</p>
+]]></description>
+            <enclosure url="https://montaneh.github.io/lidbrew-site/LidBrew-2.4.5-universal.dmg" length="6849024" type="application/octet-stream" sparkle:edSignature="JnUPz4C0KQHwUvM2Sb1QN1KmlKk7miXsBMiR0qymKX4E6h5y3GEDNiA7Ddc3X3cgJOKJnOKmrvMeS5trgz3wDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UccANHBY8r8XDbhFosUy4GzAN3oX4HiuGKRwv4fOvOVufe5ySO4I8pVHdlEXJUWYo8f/9jY2gPHPMst8tJPEBg==
-length: 1112
+edSignature: 2zIGjR+pi+ni0a9LnxhlsDcBfMlrk/hVhyNsTa6d5+hGksceACv2GKEAHCcwkEq626+OwDEfY+o6YpvES3IdAg==
+length: 1699
 -->

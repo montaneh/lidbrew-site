@@ -14,7 +14,7 @@
 <meta property="og:image:alt" content="LidBrew for Mac. Tracked AI tasks run with the lid closed.">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://montaneh.github.io/lidbrew-site/share-en.png">
 <meta name="twitter:title" content="LidBrew for Mac — Run Codex &amp; Claude Code With the Lid Closed"><meta name="twitter:description" content="Keep your MacBook awake while tracked AI tasks run. Once they finish, LidBrew requests sleep if the lid is closed. Download the DMG or build from source.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/#page","url":"https://montaneh.github.io/lidbrew-site/","name":"LidBrew for Mac — Run Codex & Claude Code With the Lid Closed","description":"Keep your MacBook awake while tracked AI tasks run. Once they finish, LidBrew requests sleep if the lid is closed. Download the DMG or build from source.","inLanguage":"en","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"}},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"Keep your MacBook awake while tracked AI tasks run. Once they finish, LidBrew requests sleep if the lid is closed. Download the DMG or build from source.","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.4.4","downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.4.4-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/#page","url":"https://montaneh.github.io/lidbrew-site/","name":"LidBrew for Mac — Run Codex & Claude Code With the Lid Closed","description":"Keep your MacBook awake while tracked AI tasks run. Once they finish, LidBrew requests sleep if the lid is closed. Download the DMG or build from source.","inLanguage":"en","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"}},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"Keep your MacBook awake while tracked AI tasks run. Once they finish, LidBrew requests sleep if the lid is closed. Download the DMG or build from source.","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.4.5","downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.4.5-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
 <script>
 (() => {
   const params = new URLSearchParams(location.search);
@@ -55,7 +55,7 @@
 <p class="sub">Close your MacBook while Codex or Claude Code works. A minute after the last tracked task ends, LidBrew requests sleep if the lid is still closed.</p>
 <div class="buttons"><a class="dark get" href="#install"><svg class="apple"><use href="#apple"/></svg><span>Download for Mac</span></a>
 <button id="play"><span class="playicon">▶</span><span>See it in action</span></button></div>
-<small>macOS 14+   ·   Apple silicon &amp; Intel   ·   v2.4.4</small><a class="source" href="https://github.com/montaneh/lidbrew">View source on GitHub</a>
+<small>macOS 14+   ·   Apple silicon &amp; Intel   ·   v2.4.5</small><a class="source" href="https://github.com/montaneh/lidbrew">View source on GitHub</a>
 </article>
 <div id="preview" role="group" aria-label="Interactive demo with sample tasks">
 <div class="mock">
@@ -123,7 +123,7 @@
 <a class="tile" href="./guides/claude-code/"><strong>Claude Code<span aria-hidden="true">↗</span></strong><span>Connect local hooks and check your first task.</span></a>
 <a class="tile" href="./compatibility/"><strong>Compatibility<span aria-hidden="true">↗</span></strong><span>Compare six clients, required permissions and limits.</span></a></div></section>
 <section id="faq" class="wrap block"><h2>FAQ</h2><div id="questions"><details id="menu-bar"><summary>Can I hide LidBrew from the Dock?</summary><p>Close the last window and choose Keep Running in Background, or select Keep in Menu Bar Only from More. Protection continues. Click the coffee cup and choose Open LidBrew to bring it back. Select Remember my choice to skip the prompt. Change it under Startup &amp; updates.</p></details>
-<details id="updates"><summary>How do I get updates?</summary><p>In Settings &amp; History → Startup &amp; updates, enable automatic checks and downloads, or choose Check for Updates. LidBrew waits until protection ends before relaunching.</p></details>
+<details id="updates"><summary>How do I get updates?</summary><p>On 2.4.1 or later, click the menu bar coffee cup and choose Check for Updates. LidBrew waits until protection ends before relaunching. Enable automatic checks and downloads in Settings &amp; History → Startup &amp; updates. For earlier versions, install the latest DMG once.</p></details>
 <details id="remove"><summary>How do I install or remove LidBrew?</summary><p>Drag LidBrew from the DMG to Applications. No Terminal or developer tools are needed. Choose Open at login in Settings if you want it to launch with your Mac. Uninstall LidBrew in Settings disconnects client integrations, removes LidBrew settings and history, and moves the app to Trash.</p></details>
 <details id="clients"><summary>Which AI clients can I use?</summary><p>Codex works directly with local sessions. Connect Claude Code or Antigravity in Settings, then restart the client. Gemini, Doubao and Grok Bot desktop tracking is experimental. Enable each in Apps. Each desktop client counts as one activity.</p></details>
 <details id="display"><summary>Do I need to keep a chat window open?</summary><p>LidBrew tracks local events and caches, even when the display is off. Keep the app and your AI clients running. Client updates, missing logs and delayed cache writes can affect detection. Verify your tasks before closing the lid.</p></details>
@@ -136,7 +136,7 @@
 <h2>Let your Mac take the night shift.</h2>
 <p>One DMG for Apple silicon and Intel Macs running macOS 14 or later. Open the disk image, drag LidBrew to Applications, then launch it from there.</p>
 <p>Preview build · Locally signed, not notarized by Apple. macOS may block it. Only open software you trust.</p>
-<a class="dark get" href="./LidBrew-2.4.4-universal.dmg" download><svg class="apple"><use href="#apple"/></svg><span>Download DMG · v2.4.4</span></a>
+<a class="dark get" href="./LidBrew-2.4.5-universal.dmg" download><svg class="apple"><use href="#apple"/></svg><span>Download DMG · v2.4.5</span></a>
 <div class="refs"><a href="./SHA256.txt">SHA-256</a><a href="https://github.com/montaneh/lidbrew#build-from-source">Build from source</a><a href="https://github.com/montaneh/lidbrew/blob/main/ASSETS.md">Code &amp; artwork rights</a></div>
 </section>
 </main>
@@ -146,6 +146,6 @@
 <a href="https://github.com/montaneh/lidbrew/blob/main/RELEASES.md">Release notes</a><a href="./#permissions">Permissions</a><a href="./#remove">Uninstall</a></div>
 <span>© 2026 Montane</span><a href="#top">Back to top ↑</a></footer>
 <dialog aria-labelledby="installer"><button id="close" aria-label="Close">×</button><img src="./mark.png" width="76" alt=""><h3 id="installer">Download for Mac</h3><p>One DMG for Apple silicon and Intel Macs running macOS 14 or later. Open the disk image, drag LidBrew to Applications, then launch it from there.</p><p class="warning">Preview build · Locally signed, not notarized by Apple. macOS may block it. Only open software you trust.</p>
-<a class="dark" href="./LidBrew-2.4.4-universal.dmg" download><svg><use href="#arrow"/></svg><span>Download DMG · v2.4.4</span></a><a class="hash" href="./SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></dialog>
+<a class="dark" href="./LidBrew-2.4.5-universal.dmg" download><svg><use href="#arrow"/></svg><span>Download DMG · v2.4.5</span></a><a class="hash" href="./SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></dialog>
 
 </body></html>
