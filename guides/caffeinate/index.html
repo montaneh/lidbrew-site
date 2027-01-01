@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does caffeinate work with the MacBook lid closed? · LidBrew</title>
+<meta name="description" content="With the lid open, caffeinate -i prevents idle sleep and lets the display turn off. Closing the lid can still put your MacBook to sleep.">
+<link rel="canonical" href="https://montaneh.github.io/lidbrew-site/guides/caffeinate/">
+<link rel="alternate" hreflang="en" href="https://montaneh.github.io/lidbrew-site/guides/caffeinate/">
+<link rel="alternate" hreflang="zh-Hans" href="https://montaneh.github.io/lidbrew-site/zh/guides/caffeinate/">
+<link rel="alternate" hreflang="x-default" href="https://montaneh.github.io/lidbrew-site/guides/caffeinate/">
+<meta property="og:site_name" content="LidBrew"><meta property="og:type" content="article">
+<meta property="og:locale" content="en_US"><meta property="og:url" content="https://montaneh.github.io/lidbrew-site/guides/caffeinate/">
+<meta property="og:title" content="Does caffeinate work with the MacBook lid closed? · LidBrew"><meta property="og:description" content="With the lid open, caffeinate -i prevents idle sleep and lets the display turn off. Closing the lid can still put your MacBook to sleep.">
+<meta property="og:image" content="https://montaneh.github.io/lidbrew-site/share-en.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LidBrew for Mac. Tracked AI tasks run with the lid closed.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://montaneh.github.io/lidbrew-site/share-en.png">
+<meta name="twitter:title" content="Does caffeinate work with the MacBook lid closed? · LidBrew"><meta name="twitter:description" content="With the lid open, caffeinate -i prevents idle sleep and lets the display turn off. Closing the lid can still put your MacBook to sleep.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://montaneh.github.io/lidbrew-site/guides/caffeinate/#page","url":"https://montaneh.github.io/lidbrew-site/guides/caffeinate/","name":"Does caffeinate work with the MacBook lid closed? · LidBrew","description":"With the lid open, caffeinate -i prevents idle sleep and lets the display turn off. Closing the lid can still put your MacBook to sleep.","inLanguage":"en","about":{"@id":"https://montaneh.github.io/lidbrew-site/#app"},"breadcrumb":{"@id":"https://montaneh.github.io/lidbrew-site/guides/caffeinate/#trail"}},{"@type":"BreadcrumbList","@id":"https://montaneh.github.io/lidbrew-site/guides/caffeinate/#trail","itemListElement":[{"@type":"ListItem","position":1,"name":"LidBrew","item":"https://montaneh.github.io/lidbrew-site/"},{"@type":"ListItem","position":2,"name":"caffeinate","item":"https://montaneh.github.io/lidbrew-site/guides/caffeinate/"}]},{"@type":"SoftwareApplication","@id":"https://montaneh.github.io/lidbrew-site/#app","name":"LidBrew","url":"https://montaneh.github.io/lidbrew-site/","description":"Keep your MacBook awake for local Codex and Claude Code tasks with the lid closed. Turn off Stay online to let it sleep after the last tracked task.","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"2.5.2","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://montaneh.github.io/lidbrew-site/#install"},"sameAs":["https://github.com/montaneh/lidbrew","https://www.producthunt.com/products/lidbrew"],"downloadUrl":"https://montaneh.github.io/lidbrew-site/LidBrew-2.5.2-universal.dmg","image":"https://montaneh.github.io/lidbrew-site/mark.png","subjectOf":{"@id":"https://github.com/montaneh/lidbrew#source"},"author":{"@type":"Person","name":"Montane","url":"https://montaneh.github.io/"}},{"@type":"SoftwareSourceCode","@id":"https://github.com/montaneh/lidbrew#source","name":"LidBrew","codeRepository":"https://github.com/montaneh/lidbrew","programmingLanguage":"Swift"}]}</script>
+<script>
+(() => {
+  const params = new URLSearchParams(location.search);
+  const lang = params.get('lang')?.toLowerCase().split('-')[0];
+  if (lang !== 'zh' && lang !== 'en') return;
+  params.delete('lang');
+  const url = new URL(lang === 'zh' ? '../../zh/guides/caffeinate/' : '../../guides/caffeinate/', location.href);
+  url.search = params;
+  url.hash = location.hash;
+  location.replace(url.href);
+})();
+</script>
+<link rel="icon" href="../../mark.png">
+
+<link rel="stylesheet" href="../../site.css?v=14">
+<noscript><style>#play,.demoControls,#try-controls{display:none}</style></noscript>
+<script defer src="../../site.js?v=12"></script></head>
+<body><svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.1.4c.1 1.6-.6 3.1-1.5 4.1-1 1.1-2.5 1.9-4 1.8-.2-1.6.6-3.1 1.5-4.1C14 1.2 15.7.4 17.1.4ZM21.8 17.4c-.5 1.3-1 2.4-1.9 3.6-1.1 1.5-2.1 2.9-3.9 2.9-1.4 0-2-1-4.1-1s-2.8 1-4.1 1c-1.7 0-3-1.8-4-3.3C1 16.5.5 11.3 3 8.5c1.3-1.5 3-2.1 4.5-2.1 1.8 0 3.1 1.1 4.4 1.1 1.1 0 3-1.2 5-1.2 1.7 0 3.5.8 4.6 2.3-4 2.2-3.4 7.4.3 8.8Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v14m-6-6 6 6 6-6M4 17v4h16v-4"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M3 9h14v5a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 6V3m4 3V3m4 3V3"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9.3 9.3 0 0 1 11 3a9.2 9.2 0 1 0 10 10Z"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+<symbol id="laptop" viewBox="0 0 24 24"><path d="M4 17V6q0-2 2-2h12q2 0 2 2v11m-19 1h22l-2 2H3z"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6Zm-4 10 3 3 5-6"/></symbol>
+</svg>
+<div class="guideTop" id="top"><header class="wrap"><a class="brand" href="../../"><img src="../../mark.png" alt="">LidBrew</a>
+<nav><a href="../../#stay-online">Stay online</a><a href="../../#how">How it works</a><a href="../../#guides">Guides</a><a href="../../#faq">FAQ</a></nav>
+<div class="actions"><a id="lang" lang="zh-CN" href="../../zh/guides/caffeinate/"><svg><use href="#globe"/></svg><span>中文</span></a><a class="dark small get" href="../../#install"><span>Download</span><svg><use href="#arrow"/></svg></a></div></header>
+
+      <div class="reading"><div class="kicker"><a href="../../">LidBrew</a> / caffeinate</div>
+      <h1>Does caffeinate work with the MacBook lid closed?</h1><p>With the lid open, caffeinate -i prevents idle sleep and lets the display turn off. Closing the lid can still put your MacBook to sleep.</p>
+      <small>Source reviewed Jan 1, 2027 · LidBrew 2.5.2</small></div></div>
+      <main><article class="reading">
+      <section><h2>Build a caffeinate command</h2><div>For 30 minutes, run <code>caffeinate -i -t 1800</code> in Terminal. The timer uses seconds. Keep that Terminal session open. Press Control-C to stop early.
+    <div class="brew" id="builder" hidden>
+      <fieldset>
+        <legend>When should it stop?</legend>
+        <div class="brewChoice">
+          <label><input name="stop" type="radio" value="time" checked>After a timer</label>
+          <label><input name="stop" type="radio" value="pid">When a process exits</label>
+        </div>
+      </fieldset>
+      <div class="brewField" id="timeField"><label for="minutes">Minutes (1–1440)</label><input id="minutes" type="text" inputmode="numeric" value="30" autocomplete="off" spellcheck="false"></div>
+      <div class="brewField" id="pidField" hidden><label for="pid">PID from Activity Monitor</label><input id="pid" type="text" inputmode="numeric" value="" autocomplete="off" spellcheck="false"></div>
+      <div class="command">
+        <output id="command" for="minutes pid" aria-live="polite"></output>
+        <button class="dark small" id="copyCommand" type="button">Copy</button>
+      </div>
+      <div class="brewNote" role="status"></div>
+    </div><p>This page cannot see your processes or run commands. When time runs out, your usual sleep settings apply. Other apps may still keep your Mac awake.</p></div></section>
+<section><h2>One build, one process, or several AI tasks?</h2><ol><li><b>Starting a build?</b> Use <code>caffeinate -i make</code> in a project you trust. The sleep assertion ends when make exits.</li><li><b>Already running?</b> Find the process ID in Activity Monitor. In <code>caffeinate -i -w 1234</code>, replace 1234 with that PID. The wait ends when the process exits.</li><li><b>Codex finishes, Claude Code keeps testing.</b> The first PID may exit too soon. An app that stays open between prompts can keep the Mac awake too long. To stop after both tasks end, track the tasks themselves.</li></ol></section>
+<section><h2>Close the lid and let your Mac sleep after the last task</h2><ol><li>In LidBrew, leave <b>Automatic</b> on and turn <b>Stay online</b> off. The default keeps your Mac available between tasks while plugged in.</li><li>Plug in your Mac. In the main window, turn on <b>Keep awake with lid closed</b> and approve the one-time administrator request if prompted. You can change this setting while tasks run. Keep the lid open while switching.</li><li>Check <a href="../codex/">local Codex sessions</a> and <a href="../claude-code/">connect Claude Code</a> if needed. Check that every local task appears and wait for <b>Safe to close the lid</b>. Lock with ⌃⌘Q, then close the lid. Leave your Mac on a hard, ventilated surface.</li><li>After the last tracked task ends or stops, LidBrew waits <a href="../../tests/sleep/">60 seconds</a>. New work cancels the countdown. With the lid open it restores normal settings. With the lid closed it also requests sleep if the final checks pass.</li></ol><p>A job running entirely on a server may have no local task to track. Check where the job runs and whether it needs the connection to your Mac.</p></section>
+      <aside>Before packing your MacBook, stop protection and confirm it has gone to sleep. LidBrew cannot detect a bag.</aside>
+      <div class="refs">Source · macOS Terminal <code>man caffeinate</code> <a href="https://github.com/montaneh/lidbrew/blob/7dbf4fd42812cb2f7540583c0187030e5d75adc8/main.swift#L434-L461">main.swift ↗</a> <a href="https://github.com/montaneh/lidbrew/blob/7dbf4fd42812cb2f7540583c0187030e5d75adc8/Protection.swift#L137-L147">Protection.swift ↗</a></div>
+      <div class="start"><a class="dark get" href="../../#install">Download for Mac</a><a href="https://github.com/montaneh/lidbrew#build-from-source">Build from source ↗</a></div>
+      <small>Free   ·   macOS 14+   ·   Apple silicon & Intel   ·   v2.5.2</small></article><section id="guides" class="wrap block"><div class="kicker">Guides</div><h2>Read next</h2><div class="tiles"><a class="tile" href="../../guides/codex/"><strong>Codex<span aria-hidden="true">↗</span></strong><span>Track local sessions without a plug-in.</span></a>
+<a class="tile" href="../../tests/sleep/"><strong>Sleep test<span aria-hidden="true">↗</span></strong><span>See what cancels the 60-second countdown.</span></a>
+<a class="tile" href="../../guides/claude-code/"><strong>Claude Code<span aria-hidden="true">↗</span></strong><span>Connect local hooks and check your first task.</span></a>
+<a class="tile" href="../../compatibility/"><strong>Compatibility<span aria-hidden="true">↗</span></strong><span>Compare six clients, required permissions and limits.</span></a></div></section></main>
+<footer class="wrap"><a class="brand" href="../../"><img src="../../mark.png" alt=""><div>LidBrew<small>© 2026 Montane</small></div></a>
+<div class="refs"><a href="https://github.com/montaneh/lidbrew">GitHub</a><a href="https://github.com/montaneh/lidbrew/issues">Feedback</a>
+<a href="https://github.com/montaneh/lidbrew/blob/main/RELEASES.md">Release notes</a><a href="../../#permissions">Permissions</a><a href="../../#remove">Uninstall</a></div>
+<a class="author" href="https://montaneh.github.io/?lang=en#connect" target="_blank" rel="noopener noreferrer">Contact Montane <span aria-hidden="true">↗</span></a><a href="#top">Back to top ↑</a></footer>
+<dialog aria-labelledby="installer"><button id="close" aria-label="Close">×</button><img src="../../mark.png" width="76" alt=""><h3 id="installer">Download for Mac</h3><p>One DMG for Apple silicon and Intel Macs running macOS 14 or later. Open the disk image, drag LidBrew to Applications, then launch it from there.</p><p class="warning">Preview build · Locally signed, not notarized by Apple. macOS may block it. Only open software you trust.</p>
+<a class="dark" href="https://lidbrew-downloads.sedanhmt.workers.dev/site/en/LidBrew-2.5.2-universal.dmg" download referrerpolicy="no-referrer"><svg><use href="#arrow"/></svg><span>Download DMG · v2.5.2</span></a>
+<div class="refs hash"><a href="../../LidBrew-2.5.2-universal.dmg" download>Alternative download</a><a href="../../SHA256.txt" target="_blank" rel="noopener">SHA-256 ↗</a></div></dialog>
+
+</body></html>

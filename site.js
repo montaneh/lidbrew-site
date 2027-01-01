@@ -72,3 +72,38 @@ function showAnswer() {
 }
 showAnswer();
 addEventListener('hashchange',showAnswer);
+
+function commandBuilder(builder) {
+  const timer = $('input[name="stop"][value="time"]');
+  const command = $('#command'), copy = $('#copyCommand'), note = $('.brewNote');
+  let revision = 0;
+  function update() {
+    revision++;
+    const timed = timer.checked, field = timed ? $('#minutes') : $('#pid');
+    $('#timeField').hidden = !timed;
+    $('#pidField').hidden = timed;
+    const valid = /^[1-9][0-9]*$/.test(field.value) && Number(field.value) <= (timed ? 1440 : 99999);
+    field.setAttribute('aria-invalid', String(!valid && field.value !== ''));
+    copy.disabled = !valid;
+    command.textContent = valid ? 'caffeinate -i ' + (timed ? '-t '+Number(field.value)*60 : '-w '+field.value) : '—';
+    note.textContent = valid
+      ? (timed ? (zh?'保持开盖。按 Control-C 可提前结束。':'Keep the lid open. Control-C stops the timer.')
+               : (zh?'确认 PID 对应要等待的进程。':'Check that the PID belongs to the intended process.'))
+      : (timed ? (zh?'请输入 1 到 1440 之间的整数。':'Enter a whole number from 1 to 1440.')
+               : (zh?'请输入有效的进程编号（1–99999）。':'Enter a process ID from 1 to 99999.'));
+  }
+  copy.addEventListener('click',async () => {
+    if (copy.disabled) return;
+    const before = revision;
+    try {
+      await navigator.clipboard.writeText(command.textContent);
+      if (before===revision) note.textContent = zh?'已复制。请粘贴到「终端」运行。':'Copied. Paste into Terminal to run.';
+    } catch {
+      if (before===revision) note.textContent = zh?'请选中上面的命令，按 ⌘C 复制。':'Select the command above and press ⌘C to copy.';
+    }
+  });
+  builder.addEventListener('input',update);
+  update();
+  builder.hidden = false;
+}
+if ($('#builder')) commandBuilder($('#builder'));
